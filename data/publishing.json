@@ -11,6 +11,37 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-112.html",
+      "headline": "Villaquilambre hosts GBF–FIDAM Open National Championships",
+      "description": "Image Media documents the 13–15 November event in León, whose programme combined ring bouts, tatami competition and traditional martial arts forms.",
+      "image": "images/gbf-fidam-2026-boxing.jpg",
+      "imageCredit": "Adilia Pinto & Joao Claudio / Image Media",
+      "imagePhotographers": [
+        "Adilia Pinto",
+        "Joao Claudio"
+      ],
+      "published": "2026-11-30T16:00:00+00:00",
+      "modified": "2026-11-30T16:00:00+00:00",
+      "eventDate": "2026-11-13",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Villaquilambre, León, Spain",
+      "homepageTag": "Combat Sports",
+      "homepageTagClass": "tag-combat",
+      "homepageAlt": "A close-range boxing exchange.",
+      "breakingText": "Villaquilambre hosts GBF–FIDAM Open National Championships",
+      "correspondents": [],
+      "photographers": [
+        "Adilia Pinto",
+        "Joao Claudio"
+      ],
+      "sourceUrls": [
+        "https://gbfworld.com/evento/open-national-championships-gbf-fidam/",
+        "https://fidamworld.com/evento/open-national-championships-gbf-fidam/",
+        "https://gbfworld.com/wp-content/uploads/2026/09/CIRCULAR-NATIONAL-CHAMPIONSHIPS-2026-LEON-1.pdf"
+      ]
+    },
+    {
       "file": "article-111.html",
       "headline": "Finestrat takes trail running from night to day at Costa Blanca Trails",
       "description": "The ninth Lurbel Finestrat Costa Blanca Trails brought three days of mountain racing to Alicante, with routes reaching 102 km.",
