@@ -11,6 +11,41 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-111.html",
+      "headline": "Finestrat takes trail running from night to day at Costa Blanca Trails",
+      "description": "The ninth Lurbel Finestrat Costa Blanca Trails brought three days of mountain racing to Alicante, with routes reaching 102 km.",
+      "image": "images/finestrat-2026-forest-paulo-nomade.jpg",
+      "imageCredit": "Paulo Nômade / Image Media",
+      "imagePhotographers": [
+        "Paulo Nômade"
+      ],
+      "published": "2026-11-30T12:00:00+00:00",
+      "modified": "2026-11-30T12:00:00+00:00",
+      "eventDate": "2026-11-13",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Finestrat, Alicante, Spain",
+      "homepageTag": "Trail Running",
+      "homepageTagClass": "tag-athletics",
+      "homepageAlt": "A runner on a wooded trail.",
+      "breakingText": "Finestrat takes trail running from night to day at Costa Blanca Trails",
+      "correspondents": [],
+      "photographers": [
+        "Diego Maranhão",
+        "Fran Paulino",
+        "Antonio Galdeano",
+        "Paulo Nômade",
+        "Leandro Rocha",
+        "Sérgio Mendes",
+        "Andres Escassi"
+      ],
+      "sourceUrls": [
+        "https://www.costablancatrails.com/",
+        "https://ayto-finestrat.es/del-13-al-15-de-noviembre-lurbel-finestrat-costa-blanca-trails-con-mas-de-2-400-participantes/",
+        "https://www.costablancatrails.com/doc/2026/programa.pdf"
+      ]
+    },
+    {
       "file": "article-110.html",
       "headline": "Pau Víctor leads Braga to four-goal win over KuPS",
       "description": "A goal and three assists from the Spanish forward shaped Braga’s 4–0 Conference League victory on 26 November.",
