@@ -11,6 +11,35 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-116.html",
+      "headline": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza",
+      "description": "The fourth edition brought national-level 5 km racing and youth mile events to Piacenza on 29 November.",
+      "image": "images/4-piazze-2026-start-johnny.jpg",
+      "imageCredit": "Johnny / Image Media",
+      "imagePhotographers": [
+        "Johnny"
+      ],
+      "published": "2026-11-30T16:00:00+00:00",
+      "modified": "2026-11-30T16:00:00+00:00",
+      "eventDate": "2026-11-29",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Piacenza, Emilia-Romagna, Italy",
+      "homepageTag": "Road Running",
+      "homepageTagClass": "tag-athletics",
+      "homepageAlt": "Runners set off beneath the start arch.",
+      "breakingText": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza",
+      "correspondents": [],
+      "photographers": [
+        "Johnny",
+        "Giorgia Donato"
+      ],
+      "sourceUrls": [
+        "https://www.fidal.it/content/Emilia-Romagna-Nella-4-Piazze-a-Piacenza-si-conferma-Gravante/187862",
+        "https://www.comune.piacenza.it/it/eventi/4-piazze-e-babbo-running"
+      ]
+    },
+    {
       "file": "article-115.html",
       "headline": "Pico de las Nieves opens Gran Canaria Bike Week from Arucas",
       "description": "The 22 November event offered a mountain challenge on Gran Canaria, with Pico de las Nieves and Artenara routes.",
