@@ -11,6 +11,35 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-115.html",
+      "headline": "Pico de las Nieves opens Gran Canaria Bike Week from Arucas",
+      "description": "The 22 November event offered a mountain challenge on Gran Canaria, with Pico de las Nieves and Artenara routes.",
+      "image": "images/gran-canaria-2026-mountains-daniel.jpg",
+      "imageCredit": "Daniel / Image Media",
+      "imagePhotographers": [
+        "Daniel"
+      ],
+      "published": "2026-11-30T16:00:00+00:00",
+      "modified": "2026-11-30T16:00:00+00:00",
+      "eventDate": "2026-11-22",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Arucas, Gran Canaria, Spain",
+      "homepageTag": "Cycling",
+      "homepageTagClass": "tag-cycling",
+      "homepageAlt": "Riders pass through Gran Canaria’s mountain landscape.",
+      "breakingText": "Pico de las Nieves opens Gran Canaria Bike Week from Arucas",
+      "correspondents": [],
+      "photographers": [
+        "Daniel",
+        "Janice"
+      ],
+      "sourceUrls": [
+        "https://picodelasnieves.com/",
+        "https://picodelasnieves.com/reglamento/"
+      ]
+    },
+    {
       "file": "article-114.html",
       "headline": "Elite Fitness KIDSROX brings young athletes to Naul",
       "description": "Image Media captures the effort and concentration of young participants at the November fitness event in Naul, Ireland.",
