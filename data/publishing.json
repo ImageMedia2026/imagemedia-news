@@ -11,6 +11,35 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-114.html",
+      "headline": "Elite Fitness KIDSROX brings young athletes to Naul",
+      "description": "Image Media captures the effort and concentration of young participants at the November fitness event in Naul, Ireland.",
+      "image": "images/kidsrox-2026-floor.jpg",
+      "imageCredit": "Sérgio Mendes & Maria Eduarda / Image Media",
+      "imagePhotographers": [
+        "Sérgio Mendes",
+        "Maria Eduarda"
+      ],
+      "published": "2026-11-30T16:00:00+00:00",
+      "modified": "2026-11-30T16:00:00+00:00",
+      "eventDate": "2026-11-21",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Naul, County Dublin, Ireland",
+      "homepageTag": "Functional Fitness",
+      "homepageTagClass": "tag-functional",
+      "homepageAlt": "A young participant performs a floor exercise.",
+      "breakingText": "Elite Fitness KIDSROX brings young athletes to Naul",
+      "correspondents": [],
+      "photographers": [
+        "Sérgio Mendes",
+        "Maria Eduarda"
+      ],
+      "sourceUrls": [
+        "https://www.monstertiming.ie/event/elite-fitness-kidsrox-2026-30/"
+      ]
+    },
+    {
       "file": "article-113.html",
       "headline": "Torino Team Challenge puts pairs to the test in Rivoli",
       "description": "LaMole Sport Academy hosted the 14–15 November finals, with pairs competing across Beginner, Regular, RX and Master divisions.",
