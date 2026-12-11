@@ -352,3 +352,146 @@ Object.assign(window.IM_I18N.content,{
     "it": "Leggi di più →"
   }
 });
+
+Object.assign(window.IM_I18N.content,{
+  "a118-title": {
+    "en": "MTV Christmas Party brings A Fábrica dos Sonhos to Europarque",
+    "pt": "MTV Christmas Party leva A Fábrica dos Sonhos ao Europarque",
+    "es": "MTV Christmas Party lleva A Fábrica dos Sonhos a Europarque",
+    "fr": "MTV Christmas Party présente A Fábrica dos Sonhos à Europarque",
+    "it": "MTV Christmas Party porta A Fábrica dos Sonhos a Europarque"
+  },
+  "a118-tag": {
+    "en": "Dance",
+    "pt": "Dança",
+    "es": "Danza",
+    "fr": "Danse",
+    "it": "Danza"
+  },
+  "a118-deck": {
+    "en": "Solo performances and ensemble choreography shared the stage in Santa Maria da Feira on 5 and 6 December.",
+    "pt": "Atuações a solo e coreografias de grupo partilharam o palco em Santa Maria da Feira a 5 e 6 de dezembro.",
+    "es": "Las actuaciones en solitario y las coreografías de grupo compartieron escenario en Santa Maria da Feira los días 5 y 6 de diciembre.",
+    "fr": "Solos et chorégraphies de groupe ont partagé la scène à Santa Maria da Feira les 5 et 6 décembre.",
+    "it": "Assoli e coreografie di gruppo hanno condiviso il palco a Santa Maria da Feira il 5 e il 6 dicembre."
+  },
+  "a118-p1": {
+    "en": "Europarque hosted MTV Christmas Party on 5 and 6 December 2026 in Santa Maria da Feira. In Image Media’s coverage, solo dancers take the stage under coloured lights while the ensemble performs in front of a winter scene.",
+    "pt": "O Europarque acolheu a MTV Christmas Party a 5 e 6 de dezembro de 2026, em Santa Maria da Feira. Nas fotografias da Image Media, os bailarinos a solo destacam-se sob luzes coloridas, enquanto o grupo dança diante de uma paisagem de inverno.",
+    "es": "Europarque acogió MTV Christmas Party los días 5 y 6 de diciembre de 2026 en Santa Maria da Feira. En la cobertura de Image Media, los bailarines actúan en solitario bajo luces de colores y el grupo baila ante un paisaje invernal.",
+    "fr": "Europarque a accueilli MTV Christmas Party les 5 et 6 décembre 2026 à Santa Maria da Feira. Dans le reportage d’Image Media, les danseurs se produisent en solo sous des lumières colorées, tandis que le groupe évolue devant un décor hivernal.",
+    "it": "Europarque ha ospitato MTV Christmas Party il 5 e il 6 dicembre 2026 a Santa Maria da Feira. Nelle immagini di Image Media, i ballerini si esibiscono da soli sotto luci colorate e il gruppo danza davanti a un paesaggio invernale."
+  },
+  "a118-p2": {
+    "en": "The set paired a snow-covered factory marked A Fábrica dos Sonhos with an illuminated star bearing the words Estrela da Imaginação. In one wide frame, the dancers fold forward together in a line. Another photograph catches a soloist low to the floor, one red-gloved hand held in the air.",
+    "pt": "A cenografia juntou uma fábrica coberta de neve, com a inscrição A Fábrica dos Sonhos, a uma estrela iluminada com as palavras Estrela da Imaginação. Num plano geral, os bailarinos inclinam-se em simultâneo, alinhados no palco. Noutro registo, uma atuação a solo é captada junto ao chão, com uma luva vermelha erguida.",
+    "es": "La escenografía reunió una fábrica nevada con el rótulo A Fábrica dos Sonhos y una estrella iluminada con las palabras Estrela da Imaginação. En un plano general, los bailarines se inclinan al unísono, en fila. Otra fotografía recoge un solo a ras de suelo, con un guante rojo alzado.",
+    "fr": "Le décor associait une usine enneigée portant l’inscription A Fábrica dos Sonhos à une étoile lumineuse où figuraient les mots Estrela da Imaginação. Sur une vue d’ensemble, les danseurs se penchent ensemble, en ligne. Une autre image saisit un solo au ras du sol, avec un gant rouge levé.",
+    "it": "La scenografia accostava una fabbrica innevata con la scritta A Fábrica dos Sonhos a una stella illuminata con le parole Estrela da Imaginação. In un campo largo i ballerini si piegano in avanti, allineati. Un’altra immagine coglie un assolo a terra, con un guanto rosso alzato."
+  },
+  "a118-photography": {
+    "en": "Photographic coverage by Michael Rosa Alexandre, Sérgio Mendes, Luis Moreira, Paulo Nomade and Carlos Pires / Image Media",
+    "pt": "Cobertura fotográfica de Michael Rosa Alexandre, Sérgio Mendes, Luis Moreira, Paulo Nomade e Carlos Pires / Image Media",
+    "es": "Cobertura fotográfica de Michael Rosa Alexandre, Sérgio Mendes, Luis Moreira, Paulo Nomade y Carlos Pires / Image Media",
+    "fr": "Couverture photo par Michael Rosa Alexandre, Sérgio Mendes, Luis Moreira, Paulo Nomade et Carlos Pires / Image Media",
+    "it": "Copertura fotografica di Michael Rosa Alexandre, Sérgio Mendes, Luis Moreira, Paulo Nomade e Carlos Pires / Image Media"
+  },
+  "a118-hero-credit": {
+    "en": "A solo dancer reaches forward under pink and blue stage lighting. Photo by Michael Rosa Alexandre / Image Media.",
+    "pt": "Uma bailarina estende os braços sob luzes cor-de-rosa e azuis. Fotografia de Michael Rosa Alexandre / Image Media.",
+    "es": "Una bailarina extiende los brazos bajo luces rosas y azules. Foto de Michael Rosa Alexandre / Image Media.",
+    "fr": "Une danseuse tend les bras sous des éclairages roses et bleus. Photo de Michael Rosa Alexandre / Image Media.",
+    "it": "Una ballerina allunga le braccia sotto luci rosa e blu. Foto di Michael Rosa Alexandre / Image Media."
+  },
+  "a118-stage-credit": {
+    "en": "An ensemble performs in front of the A Fábrica dos Sonhos and Estrela da Imaginação set. Image Media.",
+    "pt": "Um grupo dança diante do cenário A Fábrica dos Sonhos e Estrela da Imaginação. Image Media.",
+    "es": "Un grupo baila ante el decorado A Fábrica dos Sonhos y Estrela da Imaginação. Image Media.",
+    "fr": "Un groupe danse devant le décor A Fábrica dos Sonhos et Estrela da Imaginação. Image Media.",
+    "it": "Un gruppo danza davanti alla scenografia A Fábrica dos Sonhos ed Estrela da Imaginação. Image Media."
+  },
+  "a118-solo-credit": {
+    "en": "A solo performer at floor level raises a red-gloved hand. Photo by Sérgio Mendes / Image Media.",
+    "pt": "Um intérprete em atuação a solo ergue uma luva vermelha junto ao chão. Fotografia de Sérgio Mendes / Image Media.",
+    "es": "Un intérprete levanta un guante rojo en un solo a ras de suelo. Foto de Sérgio Mendes / Image Media.",
+    "fr": "Un interprète lève un gant rouge dans un solo au ras du sol. Photo de Sérgio Mendes / Image Media.",
+    "it": "Un interprete alza un guanto rosso in un assolo a terra. Foto di Sérgio Mendes / Image Media."
+  },
+  "a118-coverage-title": {
+    "en": "Image Media coverage",
+    "pt": "Cobertura Image Media",
+    "es": "Cobertura Image Media",
+    "fr": "Couverture Image Media",
+    "it": "Copertura Image Media"
+  },
+  "a118-reporting": {
+    "en": "IM News Editorial Desk",
+    "pt": "IM News Editorial Desk",
+    "es": "IM News Editorial Desk",
+    "fr": "IM News Editorial Desk",
+    "it": "IM News Editorial Desk"
+  },
+  "a118-related-title": {
+    "en": "More from Image Media",
+    "pt": "Mais da Image Media",
+    "es": "Más de Image Media",
+    "fr": "À lire sur Image Media",
+    "it": "Altre notizie da Image Media"
+  },
+  "a118-footer": {
+    "en": "Sports and culture news, without the noise.",
+    "pt": "Notícias de desporto e cultura, sem ruído.",
+    "es": "Noticias de deporte y cultura, sin ruido.",
+    "fr": "L’actualité sportive et culturelle, sans bruit.",
+    "it": "Notizie di sport e cultura, senza rumore."
+  },
+  "a118-related-link": {
+    "en": "See all Culture & Concerts coverage →",
+    "pt": "Ver toda a cobertura de Cultura e Concertos →",
+    "es": "Ver toda la cobertura de Cultura y Conciertos →",
+    "fr": "Voir toute la couverture Culture et Concerts →",
+    "it": "Tutta la copertura di Cultura e Concerti →"
+  },
+  "a118-byline": {
+    "en": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T20:41:00+00:00\">11 December 2026</time> · Santa Maria da Feira, Portugal",
+    "pt": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T20:41:00+00:00\">11 de dezembro de 2026</time> · Santa Maria da Feira, Portugal",
+    "es": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T20:41:00+00:00\">11 de diciembre de 2026</time> · Santa Maria da Feira, Portugal",
+    "fr": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T20:41:00+00:00\">11 décembre 2026</time> · Santa Maria da Feira, Portugal",
+    "it": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T20:41:00+00:00\">11 dicembre 2026</time> · Santa Maria da Feira, Portogallo"
+  },
+  "a118-tag2": {
+    "en": "Dance",
+    "pt": "Dança",
+    "es": "Danza",
+    "fr": "Danse",
+    "it": "Danza"
+  },
+  "card-c12__field__title": {
+    "en": "MTV Christmas Party brings A Fábrica dos Sonhos to Europarque",
+    "pt": "MTV Christmas Party leva A Fábrica dos Sonhos ao Europarque",
+    "es": "MTV Christmas Party lleva A Fábrica dos Sonhos a Europarque",
+    "fr": "MTV Christmas Party présente A Fábrica dos Sonhos à Europarque",
+    "it": "MTV Christmas Party porta A Fábrica dos Sonhos a Europarque"
+  },
+  "card-c12__field__deck": {
+    "en": "Solo performances and ensemble choreography shared the stage in Santa Maria da Feira on 5 and 6 December.",
+    "pt": "Atuações a solo e coreografias de grupo partilharam o palco em Santa Maria da Feira a 5 e 6 de dezembro.",
+    "es": "Las actuaciones en solitario y las coreografías de grupo compartieron escenario en Santa Maria da Feira los días 5 y 6 de diciembre.",
+    "fr": "Solos et chorégraphies de groupe ont partagé la scène à Santa Maria da Feira les 5 et 6 décembre.",
+    "it": "Assoli e coreografie di gruppo hanno condiviso il palco a Santa Maria da Feira il 5 e il 6 dicembre."
+  },
+  "card-c12__field__tag": {
+    "en": "Dance",
+    "pt": "Dança",
+    "es": "Danza",
+    "fr": "Danse",
+    "it": "Danza"
+  },
+  "card-c12__field__more": {
+    "en": "Read more →",
+    "pt": "Ler mais →",
+    "es": "Leer más →",
+    "fr": "Lire la suite →",
+    "it": "Leggi di più →"
+  }
+});

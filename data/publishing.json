@@ -11,6 +11,38 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-118.html",
+      "headline": "MTV Christmas Party brings A Fábrica dos Sonhos to Europarque",
+      "description": "Solo performances and ensemble choreography shared the stage in Santa Maria da Feira on 5 and 6 December.",
+      "image": "images/mtv-christmas-party-2026-solo-dancer.jpg",
+      "imageCredit": "Michael Rosa Alexandre / Image Media",
+      "imagePhotographers": [
+        "Michael Rosa Alexandre"
+      ],
+      "published": "2026-12-11T20:41:00+00:00",
+      "modified": "2026-12-11T20:41:00+00:00",
+      "eventDate": "2026-12-06",
+      "gridMode": "event",
+      "section": "Culture",
+      "location": "Santa Maria da Feira, Portugal",
+      "homepageTag": "Dance",
+      "homepageTagClass": "tag-culture",
+      "homepageAlt": "A solo dancer reaches forward under pink and blue stage lighting.",
+      "breakingText": "MTV Christmas Party brings A Fábrica dos Sonhos to Europarque",
+      "correspondents": [],
+      "photographers": [
+        "Michael Rosa Alexandre",
+        "Sérgio Mendes",
+        "Luis Moreira",
+        "Paulo Nomade",
+        "Carlos Pires"
+      ],
+      "sourceUrls": [
+        "https://www.europarque.pt/agenda-completa/",
+        "https://zoky.pt/en/e/mtv-christmas-party-1a302d/"
+      ]
+    },
+    {
       "file": "article-117.html",
       "headline": "Gran Canaria Bike Week closes with an untimed ride from Maspalomas",
       "description": "The 38th edition took riders from Pico de las Nieves to the roads of the island’s southeast and the Maspalomas circuit before the 6 December finale.",
