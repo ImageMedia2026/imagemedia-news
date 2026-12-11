@@ -11,6 +11,35 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-117.html",
+      "headline": "Gran Canaria Bike Week closes with an untimed ride from Maspalomas",
+      "description": "The 38th edition took riders from Pico de las Nieves to the roads of the island’s southeast and the Maspalomas circuit before the 6 December finale.",
+      "image": "images/gran-canaria-bike-week-2026-mountain-rider.jpg",
+      "imageCredit": "Image Media",
+      "imagePhotographers": [],
+      "published": "2026-12-11T19:17:07+00:00",
+      "modified": "2026-12-11T19:17:07+00:00",
+      "eventDate": "2026-12-06",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Gran Canaria, Spain",
+      "homepageTag": "Cycling",
+      "homepageTagClass": "tag-cycling",
+      "homepageAlt": "A rider waves on a mountain road in Gran Canaria.",
+      "breakingText": "Gran Canaria Bike Week closes with an untimed ride from Maspalomas",
+      "correspondents": [],
+      "photographers": [
+        "Giorgia Donato",
+        "Daniel Valencia",
+        "Viktoria"
+      ],
+      "sourceUrls": [
+        "https://grancanariabikeweek.es/reglamento-2/",
+        "https://grancanariabikeweek.es/omnium-prueba-en-circuito-cerrado-gcbw/",
+        "https://www.sportlife.es/ciclismoafondo/cicloturismo/ha-terminado-gran-canaria-bike-week-2026_337398_102.html"
+      ]
+    },
+    {
       "file": "article-116.html",
       "headline": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza",
       "description": "The fourth edition brought national-level 5 km racing and youth mile events to Piacenza on 29 November.",

@@ -153,3 +153,202 @@ Object.assign(window.IM_I18N.content,{"a115-title": {"en": "Pico de las Nieves o
 Object.assign(window.IM_I18N.content,{"a116-title": {"en": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza", "pt": "Gravante e Azeroual vencem no regresso da 4 Piazze Running a Piacenza", "es": "Gravante y Azeroual ganan en el regreso de 4 Piazze Running a Piacenza", "fr": "Gravante et Azeroual s’imposent au retour de la 4 Piazze Running à Plaisance", "it": "Gravante e Azeroual vincono alla 4 Piazze Running di Piacenza"}, "a116-tag": {"en": "Road Running", "pt": "Corrida de Estrada", "es": "Carrera en Ruta", "fr": "Course sur route", "it": "Corsa su strada"}, "a116-deck": {"en": "The fourth edition brought national-level 5 km racing and youth mile events to Piacenza on 29 November.", "pt": "A quarta edição levou provas nacionais de 5 km e corridas jovens de uma milha a Piacenza, em 29 de novembro.", "es": "La cuarta edición llevó carreras nacionales de 5 km y pruebas juveniles de una milla a Piacenza el 29 de noviembre.", "fr": "La quatrième édition a réuni des épreuves nationales de 5 km et des courses jeunes d’un mile à Plaisance le 29 novembre.", "it": "La quarta edizione ha portato a Piacenza gare nazionali di 5 km e prove giovanili sul miglio il 29 novembre."}, "a116-p1": {"en": "The fourth 4 Piazze Running took place in Piacenza on 29 November 2026, bringing road racing into the historic city centre. The national-calendar 5 km event also served as the final round of the 2026 Tour di Corsa su Strada Emilia Romagna.", "pt": "A quarta 4 Piazze Running realizou-se em Piacenza, em 29 de novembro de 2026, levando a corrida de estrada ao centro histórico. A prova de 5 km do calendário nacional foi também a última etapa do Tour di Corsa su Strada Emilia Romagna de 2026.", "es": "La cuarta 4 Piazze Running se celebró en Piacenza el 29 de noviembre de 2026, llevando la carrera en ruta al centro histórico. La prueba de 5 km del calendario nacional fue también la última cita del Tour di Corsa su Strada Emilia Romagna de 2026.", "fr": "La quatrième 4 Piazze Running s’est déroulée à Plaisance le 29 novembre 2026, au cœur du centre historique. L’épreuve de 5 km du calendrier national constituait également la dernière manche du Tour di Corsa su Strada Emilia Romagna 2026.", "it": "La quarta 4 Piazze Running si è svolta a Piacenza il 29 novembre 2026, portando la corsa su strada nel centro storico. La prova di 5 km del calendario nazionale era anche l’ultima tappa del Tour di Corsa su Strada Emilia Romagna 2026."}, "a116-p2": {"en": "Giuseppe Gravante of Corradini Rubiera won the men’s 5 km in 14:25, completing a third consecutive victory after his 2024 and 2025 successes. Mouhssine Hafid of Atletica Alessandria finished second in 14:32, followed by clubmate Andrea Mandrino in 14:34.", "pt": "Giuseppe Gravante, da Corradini Rubiera, venceu os 5 km masculinos em 14:25, somando o terceiro triunfo consecutivo após as vitórias de 2024 e 2025. Mouhssine Hafid, da Atletica Alessandria, foi segundo em 14:32, seguido do colega Andrea Mandrino em 14:34.", "es": "Giuseppe Gravante, del Corradini Rubiera, ganó los 5 km masculinos en 14:25, logrando su tercer triunfo consecutivo tras 2024 y 2025. Mouhssine Hafid, del Atletica Alessandria, fue segundo en 14:32, seguido por su compañero Andrea Mandrino en 14:34.", "fr": "Giuseppe Gravante, du Corradini Rubiera, a remporté le 5 km masculin en 14:25, signant une troisième victoire consécutive après 2024 et 2025. Mouhssine Hafid, de l’Atletica Alessandria, a terminé deuxième en 14:32, devant son coéquipier Andrea Mandrino en 14:34.", "it": "Giuseppe Gravante della Corradini Rubiera ha vinto i 5 km maschili in 14:25, firmando il terzo successo consecutivo dopo quelli del 2024 e 2025. Mouhssine Hafid dell’Atletica Alessandria è arrivato secondo in 14:32, seguito dal compagno Andrea Mandrino in 14:34."}, "a116-p3": {"en": "Nezha Azeroual of Atletica Alessandria took the women’s race in 17:19, ahead of Sofia Cafasso of Corradini Rubiera, who recorded the same time. Junior athlete Viola Morrone of Francesco Francia placed third in 17:42. The programme also featured youth races over one mile.", "pt": "Nezha Azeroual, da Atletica Alessandria, venceu a prova feminina em 17:19, à frente de Sofia Cafasso, da Corradini Rubiera, com o mesmo tempo. A júnior Viola Morrone, da Francesco Francia, foi terceira em 17:42. O programa incluiu ainda provas jovens de uma milha.", "es": "Nezha Azeroual, del Atletica Alessandria, ganó la prueba femenina en 17:19, por delante de Sofia Cafasso, del Corradini Rubiera, con el mismo tiempo. La júnior Viola Morrone, del Francesco Francia, fue tercera en 17:42. El programa incluyó también carreras juveniles de una milla.", "fr": "Nezha Azeroual, de l’Atletica Alessandria, a gagné la course féminine en 17:19 devant Sofia Cafasso, du Corradini Rubiera, créditée du même temps. La junior Viola Morrone, du Francesco Francia, a pris la troisième place en 17:42. Le programme comprenait aussi des courses jeunes sur un mile.", "it": "Nezha Azeroual dell’Atletica Alessandria ha vinto la gara femminile in 17:19 davanti a Sofia Cafasso della Corradini Rubiera, accreditata dello stesso tempo. La junior Viola Morrone della Francesco Francia è giunta terza in 17:42. Il programma comprendeva anche gare giovanili sul miglio."}, "a116-p4": {"en": "Johnny and Giorgia Donato provided Image Media’s coverage. The photographs capture the field setting off beneath the start arch, women racing through the city centre and a brass band performing beside the course.", "pt": "Johnny e Giorgia Donato asseguraram a cobertura da Image Media. As fotografias mostram a partida sob o arco, atletas na prova feminina a atravessar o centro histórico e uma banda de metais junto ao percurso.", "es": "Johnny y Giorgia Donato realizaron la cobertura de Image Media. Las fotografías muestran la salida bajo el arco, corredoras atravesando el centro histórico y una banda de metales junto al recorrido.", "fr": "Johnny et Giorgia Donato ont assuré la couverture d’Image Media. Les photographies montrent le départ sous l’arche, des coureuses dans le centre historique et une fanfare au bord du parcours.", "it": "Johnny e Giorgia Donato hanno curato la copertura di Image Media. Le fotografie mostrano la partenza sotto l’arco, le atlete in gara nel centro storico e una banda di ottoni lungo il percorso."}, "a116-hero-credit": {"en": "Runners set off beneath the start arch. Photo: Johnny / Image Media.", "pt": "Atletas partem sob o arco de partida. Fotografia: Johnny / Image Media.", "es": "Los corredores salen bajo el arco. Foto: Johnny / Image Media.", "fr": "Les coureurs s’élancent sous l’arche de départ. Photo: Johnny / Image Media.", "it": "I corridori partono sotto l’arco. Foto: Johnny / Image Media."}, "a116-inline1-credit": {"en": "Women race through central Piacenza. Coverage: Johnny & Giorgia Donato / Image Media.", "pt": "Atletas disputam a prova feminina no centro de Piacenza. Cobertura: Johnny & Giorgia Donato / Image Media.", "es": "Corredoras compiten en el centro de Piacenza. Cobertura: Johnny & Giorgia Donato / Image Media.", "fr": "Des coureuses dans le centre de Plaisance. Couverture: Johnny & Giorgia Donato / Image Media.", "it": "Atlete in gara nel centro di Piacenza. Copertura: Johnny & Giorgia Donato / Image Media."}, "a116-inline2-credit": {"en": "A brass band performs beside the course. Coverage: Johnny & Giorgia Donato / Image Media.", "pt": "Uma banda de metais atua junto ao percurso. Cobertura: Johnny & Giorgia Donato / Image Media.", "es": "Una banda de metales actúa junto al recorrido. Cobertura: Johnny & Giorgia Donato / Image Media.", "fr": "Une fanfare joue au bord du parcours. Couverture: Johnny & Giorgia Donato / Image Media.", "it": "Una banda di ottoni si esibisce lungo il percorso. Copertura: Johnny & Giorgia Donato / Image Media."}, "a116-coverage-title": {"en": "Image Media coverage", "pt": "Cobertura Image Media", "es": "Cobertura Image Media", "fr": "Couverture Image Media", "it": "Copertura Image Media"}, "a116-reporting": {"en": "IM News Editorial Desk", "pt": "IM News Editorial Desk", "es": "IM News Editorial Desk", "fr": "IM News Editorial Desk", "it": "IM News Editorial Desk"}, "a116-related-title": {"en": "More from Image Media", "pt": "Mais da Image Media", "es": "Más de Image Media", "fr": "À lire sur Image Media", "it": "Altre notizie da Image Media"}, "a116-related-link": {"en": "See all Sports coverage →", "pt": "Ver toda a cobertura de Desporto →", "es": "Ver toda la cobertura deportiva →", "fr": "Voir toute l’actualité sportive →", "it": "Leggi tutte le notizie sportive →"}, "a116-footer": {"en": "Sports and culture news, without the noise.", "pt": "Notícias de desporto e cultura, sem ruído.", "es": "Noticias de deporte y cultura, sin ruido.", "fr": "L’actualité sportive et culturelle, sans bruit.", "it": "Notizie di sport e cultura, senza rumore."}, "a116-photography": {"en": "Photographic coverage: Johnny; Giorgia Donato / Image Media", "pt": "Cobertura fotográfica: Johnny; Giorgia Donato / Image Media", "es": "Cobertura fotográfica: Johnny; Giorgia Donato / Image Media", "fr": "Couverture photographique: Johnny; Giorgia Donato / Image Media", "it": "Copertura fotografica: Johnny; Giorgia Donato / Image Media"}, "a116-byline": {"en": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 November 2026</time> · Piacenza, Italy", "pt": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 de novembro de 2026</time> · Piacenza, Itália", "es": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 de noviembre de 2026</time> · Piacenza, Italia", "fr": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 novembre 2026</time> · Piacenza, Italie", "it": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 novembre 2026</time> · Piacenza, Italia"}, "a116-tag2": {"en": "Road Running", "pt": "Corrida de Estrada", "es": "Carrera en Ruta", "fr": "Course sur route", "it": "Corsa su strada"}, "card-s108__field__tag": {"en": "Road Running", "pt": "Corrida de Estrada", "es": "Carrera en Ruta", "fr": "Course sur route", "it": "Corsa su strada"}, "card-s108__field__title": {"en": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza", "pt": "Gravante e Azeroual vencem no regresso da 4 Piazze Running a Piacenza", "es": "Gravante y Azeroual ganan en el regreso de 4 Piazze Running a Piacenza", "fr": "Gravante et Azeroual s’imposent au retour de la 4 Piazze Running à Plaisance", "it": "Gravante e Azeroual vincono alla 4 Piazze Running di Piacenza"}, "card-s108__field__deck": {"en": "The fourth edition brought national-level 5 km racing and youth mile events to Piacenza on 29 November.", "pt": "A quarta edição levou provas nacionais de 5 km e corridas jovens de uma milha a Piacenza, em 29 de novembro.", "es": "La cuarta edición llevó carreras nacionales de 5 km y pruebas juveniles de una milla a Piacenza el 29 de noviembre.", "fr": "La quatrième édition a réuni des épreuves nationales de 5 km et des courses jeunes d’un mile à Plaisance le 29 novembre.", "it": "La quarta edizione ha portato a Piacenza gare nazionali di 5 km e prove giovanili sul miglio il 29 novembre."}, "card-s108__field__more": {"en": "Read more →", "pt": "Ler mais →", "es": "Leer más →", "fr": "Lire la suite →", "it": "Leggi di più →"}});
 
 Object.assign(window.IM_I18N.content,{"a116-title": {"en": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza", "pt": "Gravante e Azeroual vencem no regresso da 4 Piazze Running a Piacenza", "es": "Gravante y Azeroual ganan en el regreso de 4 Piazze Running a Piacenza", "fr": "Gravante et Azeroual s’imposent au retour de la 4 Piazze Running à Plaisance", "it": "Gravante e Azeroual vincono alla 4 Piazze Running di Piacenza"}, "a116-tag": {"en": "Road Running", "pt": "Corrida de Estrada", "es": "Carrera en Ruta", "fr": "Course sur route", "it": "Corsa su strada"}, "a116-deck": {"en": "The fourth edition brought national-level 5 km racing and youth mile events to Piacenza on 29 November.", "pt": "A quarta edição levou provas nacionais de 5 km e corridas jovens de uma milha a Piacenza, em 29 de novembro.", "es": "La cuarta edición llevó carreras nacionales de 5 km y pruebas juveniles de una milla a Piacenza el 29 de noviembre.", "fr": "La quatrième édition a réuni des épreuves nationales de 5 km et des courses jeunes d’un mile à Plaisance le 29 novembre.", "it": "La quarta edizione ha portato a Piacenza gare nazionali di 5 km e prove giovanili sul miglio il 29 novembre."}, "a116-p1": {"en": "The fourth 4 Piazze Running took place in Piacenza on 29 November 2026, bringing road racing into the historic city centre. The national-calendar 5 km event also served as the final round of the 2026 Tour di Corsa su Strada Emilia Romagna.", "pt": "A quarta 4 Piazze Running realizou-se em Piacenza, em 29 de novembro de 2026, levando a corrida de estrada ao centro histórico. A prova de 5 km do calendário nacional foi também a última etapa do Tour di Corsa su Strada Emilia Romagna de 2026.", "es": "La cuarta 4 Piazze Running se celebró en Piacenza el 29 de noviembre de 2026, llevando la carrera en ruta al centro histórico. La prueba de 5 km del calendario nacional fue también la última cita del Tour di Corsa su Strada Emilia Romagna de 2026.", "fr": "La quatrième 4 Piazze Running s’est déroulée à Plaisance le 29 novembre 2026, au cœur du centre historique. L’épreuve de 5 km du calendrier national constituait également la dernière manche du Tour di Corsa su Strada Emilia Romagna 2026.", "it": "La quarta 4 Piazze Running si è svolta a Piacenza il 29 novembre 2026, portando la corsa su strada nel centro storico. La prova di 5 km del calendario nazionale era anche l’ultima tappa del Tour di Corsa su Strada Emilia Romagna 2026."}, "a116-p2": {"en": "Giuseppe Gravante of Corradini Rubiera won the men’s 5 km in 14:25, completing a third consecutive victory after his 2024 and 2025 successes. Mouhssine Hafid of Atletica Alessandria finished second in 14:32, followed by clubmate Andrea Mandrino in 14:34.", "pt": "Giuseppe Gravante, da Corradini Rubiera, venceu os 5 km masculinos em 14:25, somando o terceiro triunfo consecutivo após as vitórias de 2024 e 2025. Mouhssine Hafid, da Atletica Alessandria, foi segundo em 14:32, seguido do colega Andrea Mandrino em 14:34.", "es": "Giuseppe Gravante, del Corradini Rubiera, ganó los 5 km masculinos en 14:25, logrando su tercer triunfo consecutivo tras 2024 y 2025. Mouhssine Hafid, del Atletica Alessandria, fue segundo en 14:32, seguido por su compañero Andrea Mandrino en 14:34.", "fr": "Giuseppe Gravante, du Corradini Rubiera, a remporté le 5 km masculin en 14:25, signant une troisième victoire consécutive après 2024 et 2025. Mouhssine Hafid, de l’Atletica Alessandria, a terminé deuxième en 14:32, devant son coéquipier Andrea Mandrino en 14:34.", "it": "Giuseppe Gravante della Corradini Rubiera ha vinto i 5 km maschili in 14:25, firmando il terzo successo consecutivo dopo quelli del 2024 e 2025. Mouhssine Hafid dell’Atletica Alessandria è arrivato secondo in 14:32, seguito dal compagno Andrea Mandrino in 14:34."}, "a116-p3": {"en": "Nezha Azeroual of Atletica Alessandria took the women’s race in 17:19, ahead of Sofia Cafasso of Corradini Rubiera, who recorded the same time. Junior athlete Viola Morrone of Francesco Francia placed third in 17:42. The programme also featured youth races over one mile.", "pt": "Nezha Azeroual, da Atletica Alessandria, venceu a prova feminina em 17:19, à frente de Sofia Cafasso, da Corradini Rubiera, com o mesmo tempo. A júnior Viola Morrone, da Francesco Francia, foi terceira em 17:42. O programa incluiu ainda provas jovens de uma milha.", "es": "Nezha Azeroual, del Atletica Alessandria, ganó la prueba femenina en 17:19, por delante de Sofia Cafasso, del Corradini Rubiera, con el mismo tiempo. La júnior Viola Morrone, del Francesco Francia, fue tercera en 17:42. El programa incluyó también carreras juveniles de una milla.", "fr": "Nezha Azeroual, de l’Atletica Alessandria, a gagné la course féminine en 17:19 devant Sofia Cafasso, du Corradini Rubiera, créditée du même temps. La junior Viola Morrone, du Francesco Francia, a pris la troisième place en 17:42. Le programme comprenait aussi des courses jeunes sur un mile.", "it": "Nezha Azeroual dell’Atletica Alessandria ha vinto la gara femminile in 17:19 davanti a Sofia Cafasso della Corradini Rubiera, accreditata dello stesso tempo. La junior Viola Morrone della Francesco Francia è giunta terza in 17:42. Il programma comprendeva anche gare giovanili sul miglio."}, "a116-p4": {"en": "Johnny and Giorgia Donato provided Image Media’s coverage. The photographs capture the field setting off beneath the start arch, women racing through the city centre and a brass band performing beside the course.", "pt": "Johnny e Giorgia Donato asseguraram a cobertura da Image Media. As fotografias mostram a partida sob o arco, atletas na prova feminina a atravessar o centro histórico e uma banda de metais junto ao percurso.", "es": "Johnny y Giorgia Donato realizaron la cobertura de Image Media. Las fotografías muestran la salida bajo el arco, corredoras atravesando el centro histórico y una banda de metales junto al recorrido.", "fr": "Johnny et Giorgia Donato ont assuré la couverture d’Image Media. Les photographies montrent le départ sous l’arche, des coureuses dans le centre historique et une fanfare au bord du parcours.", "it": "Johnny e Giorgia Donato hanno curato la copertura di Image Media. Le fotografie mostrano la partenza sotto l’arco, le atlete in gara nel centro storico e una banda di ottoni lungo il percorso."}, "a116-hero-credit": {"en": "Runners set off beneath the start arch. Photo: Johnny / Image Media.", "pt": "Atletas partem sob o arco de partida. Fotografia: Johnny / Image Media.", "es": "Los corredores salen bajo el arco. Foto: Johnny / Image Media.", "fr": "Les coureurs s’élancent sous l’arche de départ. Photo: Johnny / Image Media.", "it": "I corridori partono sotto l’arco. Foto: Johnny / Image Media."}, "a116-inline1-credit": {"en": "Women race through central Piacenza. Coverage: Johnny & Giorgia Donato / Image Media.", "pt": "Atletas disputam a prova feminina no centro de Piacenza. Cobertura: Johnny & Giorgia Donato / Image Media.", "es": "Corredoras compiten en el centro de Piacenza. Cobertura: Johnny & Giorgia Donato / Image Media.", "fr": "Des coureuses dans le centre de Plaisance. Couverture: Johnny & Giorgia Donato / Image Media.", "it": "Atlete in gara nel centro di Piacenza. Copertura: Johnny & Giorgia Donato / Image Media."}, "a116-inline2-credit": {"en": "A brass band performs beside the course. Coverage: Johnny & Giorgia Donato / Image Media.", "pt": "Uma banda de metais atua junto ao percurso. Cobertura: Johnny & Giorgia Donato / Image Media.", "es": "Una banda de metales actúa junto al recorrido. Cobertura: Johnny & Giorgia Donato / Image Media.", "fr": "Une fanfare joue au bord du parcours. Couverture: Johnny & Giorgia Donato / Image Media.", "it": "Una banda di ottoni si esibisce lungo il percorso. Copertura: Johnny & Giorgia Donato / Image Media."}, "a116-coverage-title": {"en": "Image Media coverage", "pt": "Cobertura Image Media", "es": "Cobertura Image Media", "fr": "Couverture Image Media", "it": "Copertura Image Media"}, "a116-reporting": {"en": "IM News Editorial Desk", "pt": "IM News Editorial Desk", "es": "IM News Editorial Desk", "fr": "IM News Editorial Desk", "it": "IM News Editorial Desk"}, "a116-related-title": {"en": "More from Image Media", "pt": "Mais da Image Media", "es": "Más de Image Media", "fr": "À lire sur Image Media", "it": "Altre notizie da Image Media"}, "a116-related-link": {"en": "See all Sports coverage →", "pt": "Ver toda a cobertura de Desporto →", "es": "Ver toda la cobertura deportiva →", "fr": "Voir toute l’actualité sportive →", "it": "Leggi tutte le notizie sportive →"}, "a116-footer": {"en": "Sports and culture news, without the noise.", "pt": "Notícias de desporto e cultura, sem ruído.", "es": "Noticias de deporte y cultura, sin ruido.", "fr": "L’actualité sportive et culturelle, sans bruit.", "it": "Notizie di sport e cultura, senza rumore."}, "a116-photography": {"en": "Photographic coverage: Johnny; Giorgia Donato / Image Media", "pt": "Cobertura fotográfica: Johnny; Giorgia Donato / Image Media", "es": "Cobertura fotográfica: Johnny; Giorgia Donato / Image Media", "fr": "Couverture photographique: Johnny; Giorgia Donato / Image Media", "it": "Copertura fotografica: Johnny; Giorgia Donato / Image Media"}, "a116-byline": {"en": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 November 2026</time> · Piacenza, Italy", "pt": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 de novembro de 2026</time> · Piacenza, Itália", "es": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 de noviembre de 2026</time> · Piacenza, Italia", "fr": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 novembre 2026</time> · Piacenza, Italie", "it": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-11-30T16:00:00+00:00\">30 novembre 2026</time> · Piacenza, Italia"}, "a116-tag2": {"en": "Road Running", "pt": "Corrida de Estrada", "es": "Carrera en Ruta", "fr": "Course sur route", "it": "Corsa su strada"}, "card-s108__field__tag": {"en": "Road Running", "pt": "Corrida de Estrada", "es": "Carrera en Ruta", "fr": "Course sur route", "it": "Corsa su strada"}, "card-s108__field__title": {"en": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza", "pt": "Gravante e Azeroual vencem no regresso da 4 Piazze Running a Piacenza", "es": "Gravante y Azeroual ganan en el regreso de 4 Piazze Running a Piacenza", "fr": "Gravante et Azeroual s’imposent au retour de la 4 Piazze Running à Plaisance", "it": "Gravante e Azeroual vincono alla 4 Piazze Running di Piacenza"}, "card-s108__field__deck": {"en": "The fourth edition brought national-level 5 km racing and youth mile events to Piacenza on 29 November.", "pt": "A quarta edição levou provas nacionais de 5 km e corridas jovens de uma milha a Piacenza, em 29 de novembro.", "es": "La cuarta edición llevó carreras nacionales de 5 km y pruebas juveniles de una milla a Piacenza el 29 de noviembre.", "fr": "La quatrième édition a réuni des épreuves nationales de 5 km et des courses jeunes d’un mile à Plaisance le 29 novembre.", "it": "La quarta edizione ha portato a Piacenza gare nazionali di 5 km e prove giovanili sul miglio il 29 novembre."}, "card-s108__field__more": {"en": "Read more →", "pt": "Ler mais →", "es": "Leer más →", "fr": "Lire la suite →", "it": "Leggi di più →"}, "a116-home-tag": {"en": "Road Running", "pt": "Corrida de Estrada", "es": "Carrera en Ruta", "fr": "Course sur route", "it": "Corsa su strada"}, "a116-home-title": {"en": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza", "pt": "Gravante e Azeroual vencem no regresso da 4 Piazze Running a Piacenza", "es": "Gravante y Azeroual ganan en el regreso de 4 Piazze Running a Piacenza", "fr": "Gravante et Azeroual s’imposent au retour de la 4 Piazze Running à Plaisance", "it": "Gravante e Azeroual vincono alla 4 Piazze Running di Piacenza"}, "a116-home-deck": {"en": "The fourth edition brought national-level 5 km racing and youth mile events to Piacenza on 29 November.", "pt": "A quarta edição levou provas nacionais de 5 km e corridas jovens de uma milha a Piacenza, em 29 de novembro.", "es": "La cuarta edición llevó carreras nacionales de 5 km y pruebas juveniles de una milla a Piacenza el 29 de noviembre.", "fr": "La quatrième édition a réuni des épreuves nationales de 5 km et des courses jeunes d’un mile à Plaisance le 29 novembre.", "it": "La quarta edizione ha portato a Piacenza gare nazionali di 5 km e prove giovanili sul miglio il 29 novembre."}, "a116-home-byline": {"en": "IM News Editorial Desk · Piacenza, Italy", "pt": "IM News Editorial Desk · Piacenza, Itália", "es": "IM News Editorial Desk · Piacenza, Italia", "fr": "IM News Editorial Desk · Piacenza, Italie", "it": "IM News Editorial Desk · Piacenza, Italia"}, "a116-breaking": {"en": "Gravante and Azeroual win as 4 Piazze Running returns to Piacenza", "pt": "Gravante e Azeroual vencem no regresso da 4 Piazze Running a Piacenza", "es": "Gravante y Azeroual ganan en el regreso de 4 Piazze Running a Piacenza", "fr": "Gravante et Azeroual s’imposent au retour de la 4 Piazze Running à Plaisance", "it": "Gravante e Azeroual vincono alla 4 Piazze Running di Piacenza"}});
+
+Object.assign(window.IM_I18N.content,{
+  "a117-tag": {
+    "en": "Cycling",
+    "pt": "Ciclismo",
+    "es": "Ciclismo",
+    "fr": "Cyclisme",
+    "it": "Ciclismo"
+  },
+  "a117-title": {
+    "en": "Gran Canaria Bike Week closes with an untimed ride from Maspalomas",
+    "pt": "Gran Canaria Bike Week termina com uma etapa sem cronómetro a partir de Maspalomas",
+    "es": "La Gran Canaria Bike Week cierra con una etapa sin cronómetro desde Maspalomas",
+    "fr": "La Gran Canaria Bike Week s’achève par une étape sans chrono au départ de Maspalomas",
+    "it": "La Gran Canaria Bike Week si chiude con una tappa senza cronometro da Maspalomas"
+  },
+  "a117-deck": {
+    "en": "The 38th edition took riders from Pico de las Nieves to the roads of the island’s southeast and the Maspalomas circuit before the 6 December finale.",
+    "pt": "A 38.ª edição levou os ciclistas do Pico de las Nieves às estradas do sudeste da ilha e ao circuito de Maspalomas, antes do encerramento a 6 de dezembro.",
+    "es": "La 38.ª edición llevó a los ciclistas del Pico de las Nieves a las carreteras del sureste de la isla y al circuito de Maspalomas antes del cierre del 6 de diciembre.",
+    "fr": "La 38e édition a emmené les cyclistes du Pico de las Nieves aux routes du sud-est de l’île et au circuit de Maspalomas avant la dernière étape, le 6 décembre.",
+    "it": "La 38ª edizione ha portato i ciclisti dal Pico de las Nieves alle strade del sud-est dell’isola e al circuito di Maspalomas prima del finale del 6 dicembre."
+  },
+  "a117-p1": {
+    "en": "Gran Canaria Bike Week ended on 6 December 2026 with Love Gran Canaria by Dunas, an untimed ride from Maspalomas. The 38th edition had opened on 22 November with the Gran Fondo Pico de las Nieves from Arucas. Riders returned to Pico de las Nieves for a hill time trial on 30 November.",
+    "pt": "A Gran Canaria Bike Week terminou a 6 de dezembro de 2026 com a Love Gran Canaria by Dunas, uma etapa sem cronómetro com partida de Maspalomas. A 38.ª edição tinha começado a 22 de novembro com a Gran Fondo Pico de las Nieves, em Arucas. Os ciclistas voltaram ao Pico de las Nieves a 30 de novembro para um contrarrelógio de subida.",
+    "es": "La Gran Canaria Bike Week terminó el 6 de diciembre de 2026 con Love Gran Canaria by Dunas, una etapa sin cronómetro con salida en Maspalomas. La 38.ª edición había comenzado el 22 de noviembre con la Gran Fondo Pico de las Nieves, desde Arucas. Los ciclistas regresaron al Pico de las Nieves el 30 de noviembre para una cronoescalada.",
+    "fr": "La Gran Canaria Bike Week s’est achevée le 6 décembre 2026 par Love Gran Canaria by Dunas, une étape sans chrono au départ de Maspalomas. La 38e édition avait débuté le 22 novembre par la Gran Fondo Pico de las Nieves, au départ d’Arucas. Les cyclistes ont retrouvé le Pico de las Nieves le 30 novembre pour un contre-la-montre en côte.",
+    "it": "La Gran Canaria Bike Week si è conclusa il 6 dicembre 2026 con Love Gran Canaria by Dunas, una tappa senza cronometro con partenza da Maspalomas. La 38ª edizione si era aperta il 22 novembre con la Gran Fondo Pico de las Nieves da Arucas. I ciclisti sono tornati sul Pico de las Nieves il 30 novembre per una cronoscalata."
+  },
+  "a117-p2": {
+    "en": "On 1 December, the Sureste Rural stage was scheduled to leave Maspalomas at 09:00. The organiser’s route covered 75 km and 1,425 metres of climbing, with the Alto de Tunte as its highest point. Two days later, Circuit Xperience brought riders onto the closed Maspalomas circuit.",
+    "pt": "A etapa Sureste Rural, de 1 de dezembro, tinha partida marcada para as 09h00, em Maspalomas. O percurso definido pela organização previa 75 km e 1 425 metros de desnível positivo, com o Alto de Tunte como ponto mais elevado. Dois dias depois, a Circuit Xperience levou os ciclistas ao circuito fechado de Maspalomas.",
+    "es": "La etapa Sureste Rural, el 1 de diciembre, tenía prevista la salida a las 09:00 en Maspalomas. El recorrido de la organización sumaba 75 km y 1.425 metros de desnivel positivo, con el Alto de Tunte como punto más alto. Dos días después, Circuit Xperience llevó a los ciclistas al circuito cerrado de Maspalomas.",
+    "fr": "Le 1er décembre, le départ de l’étape Sureste Rural était prévu à 9 h à Maspalomas. Le parcours de l’organisation totalisait 75 km et 1 425 mètres de dénivelé positif, avec l’Alto de Tunte comme point culminant. Deux jours plus tard, Circuit Xperience a emmené les cyclistes sur le circuit fermé de Maspalomas.",
+    "it": "Il 1º dicembre la partenza della tappa Sureste Rural era in programma alle 9 a Maspalomas. Il percorso dell’organizzazione prevedeva 75 km e 1.425 metri di dislivello positivo, con l’Alto de Tunte come punto più alto. Due giorni dopo, Circuit Xperience ha portato i ciclisti sul circuito chiuso di Maspalomas."
+  },
+  "a117-p3": {
+    "en": "The closing ceremony recognised the Circuit Xperience leaders and the riders who topped the combined classification from the timed sections on 2 and 4 December. The event was organised by the Ayuntamiento de San Bartolomé de Tirajana and DG Eventos.",
+    "pt": "A cerimónia de encerramento distinguiu os melhores da Circuit Xperience e os primeiros da classificação conjunta dos troços cronometrados de 2 e 4 de dezembro. A organização esteve a cargo do Ayuntamiento de San Bartolomé de Tirajana e da DG Eventos.",
+    "es": "La ceremonia de clausura premió a los mejores de Circuit Xperience y a quienes encabezaron la clasificación conjunta de los tramos cronometrados del 2 y el 4 de diciembre. El Ayuntamiento de San Bartolomé de Tirajana y DG Eventos organizaron la prueba.",
+    "fr": "La cérémonie de clôture a récompensé les meilleurs de Circuit Xperience ainsi que les premiers du classement cumulé des secteurs chronométrés des 2 et 4 décembre. L’Ayuntamiento de San Bartolomé de Tirajana et DG Eventos ont organisé l’événement.",
+    "it": "La cerimonia di chiusura ha premiato i migliori di Circuit Xperience e i primi della classifica complessiva dei tratti cronometrati del 2 e del 4 dicembre. L’evento è stato organizzato dall’Ayuntamiento de San Bartolomé de Tirajana e da DG Eventos."
+  },
+  "a117-hero-credit": {
+    "en": "A rider waves on a mountain road in Gran Canaria. Image Media.",
+    "pt": "Um ciclista acena numa estrada de montanha em Gran Canaria. Image Media.",
+    "es": "Un ciclista saluda en una carretera de montaña de Gran Canaria. Image Media.",
+    "fr": "Un cycliste salue sur une route de montagne de Gran Canaria. Image Media.",
+    "it": "Un ciclista saluta su una strada di montagna di Gran Canaria. Image Media."
+  },
+  "a117-inline1-credit": {
+    "en": "Riders pass the timing mat at Pico de las Nieves. Image Media.",
+    "pt": "Ciclistas passam pelo tapete de cronometragem no Pico de las Nieves. Image Media.",
+    "es": "Los ciclistas pasan por la alfombra de cronometraje en el Pico de las Nieves. Image Media.",
+    "fr": "Des cyclistes passent sur le tapis de chronométrage au Pico de las Nieves. Image Media.",
+    "it": "I ciclisti passano sul tappeto di cronometraggio al Pico de las Nieves. Image Media."
+  },
+  "a117-inline2-credit": {
+    "en": "Six cyclists pose with their bikes on the circuit. Image Media.",
+    "pt": "Seis ciclistas posam com as bicicletas no circuito. Image Media.",
+    "es": "Seis ciclistas posan con sus bicicletas en el circuito. Image Media.",
+    "fr": "Six cyclistes posent avec leurs vélos sur le circuit. Image Media.",
+    "it": "Sei ciclisti posano con le loro biciclette sul circuito. Image Media."
+  },
+  "a117-inline3-credit": {
+    "en": "Riders and event staff gather for a group photograph. Image Media.",
+    "pt": "Ciclistas e equipa do evento juntam-se para uma fotografia de grupo. Image Media.",
+    "es": "Ciclistas y personal del evento se reúnen para una foto de grupo. Image Media.",
+    "fr": "Les cyclistes et l’équipe de l’événement se retrouvent pour une photo de groupe. Image Media.",
+    "it": "I ciclisti e lo staff dell’evento si riuniscono per una foto di gruppo. Image Media."
+  },
+  "a117-photography": {
+    "en": "Photographic coverage by Giorgia Donato, Daniel Valencia and Viktoria / Image Media",
+    "pt": "Cobertura fotográfica de Giorgia Donato, Daniel Valencia e Viktoria / Image Media",
+    "es": "Cobertura fotográfica de Giorgia Donato, Daniel Valencia y Viktoria / Image Media",
+    "fr": "Couverture photo par Giorgia Donato, Daniel Valencia et Viktoria / Image Media",
+    "it": "Copertura fotografica di Giorgia Donato, Daniel Valencia e Viktoria / Image Media"
+  },
+  "a117-coverage-title": {
+    "en": "Image Media coverage",
+    "pt": "Cobertura Image Media",
+    "es": "Cobertura Image Media",
+    "fr": "Couverture Image Media",
+    "it": "Copertura Image Media"
+  },
+  "a117-reporting": {
+    "en": "IM News Editorial Desk",
+    "pt": "IM News Editorial Desk",
+    "es": "IM News Editorial Desk",
+    "fr": "IM News Editorial Desk",
+    "it": "IM News Editorial Desk"
+  },
+  "a117-related-title": {
+    "en": "More from Image Media",
+    "pt": "Mais da Image Media",
+    "es": "Más de Image Media",
+    "fr": "À lire sur Image Media",
+    "it": "Altre notizie da Image Media"
+  },
+  "a117-related-link": {
+    "en": "See all Sports coverage →",
+    "pt": "Ver toda a cobertura de Desporto →",
+    "es": "Ver toda la cobertura deportiva →",
+    "fr": "Voir toute l’actualité sportive →",
+    "it": "Leggi tutte le notizie sportive →"
+  },
+  "a117-footer": {
+    "en": "Sports and culture news, without the noise.",
+    "pt": "Notícias de desporto e cultura, sem ruído.",
+    "es": "Noticias de deporte y cultura, sin ruido.",
+    "fr": "L’actualité sportive et culturelle, sans bruit.",
+    "it": "Notizie di sport e cultura, senza rumore."
+  },
+  "a117-related-opening": {
+    "en": "Read the report from the opening Gran Fondo",
+    "pt": "Leia a reportagem da Gran Fondo de abertura",
+    "es": "Lee la crónica de la Gran Fondo inaugural",
+    "fr": "Lire le reportage sur la Gran Fondo d’ouverture",
+    "it": "Leggi il reportage sulla Gran Fondo di apertura"
+  },
+  "a117-tag2": {
+    "en": "Cycling",
+    "pt": "Ciclismo",
+    "es": "Ciclismo",
+    "fr": "Cyclisme",
+    "it": "Ciclismo"
+  },
+  "a117-breaking": {
+    "en": "Gran Canaria Bike Week closes with an untimed ride from Maspalomas",
+    "pt": "Gran Canaria Bike Week termina com uma etapa sem cronómetro a partir de Maspalomas",
+    "es": "La Gran Canaria Bike Week cierra con una etapa sin cronómetro desde Maspalomas",
+    "fr": "La Gran Canaria Bike Week s’achève par une étape sans chrono au départ de Maspalomas",
+    "it": "La Gran Canaria Bike Week si chiude con una tappa senza cronometro da Maspalomas"
+  },
+  "a117-home-byline": {
+    "en": "IM News Editorial Desk · Gran Canaria, Spain",
+    "pt": "IM News Editorial Desk · Gran Canaria, Espanha",
+    "es": "IM News Editorial Desk · Gran Canaria, España",
+    "fr": "IM News Editorial Desk · Gran Canaria, Espagne",
+    "it": "IM News Editorial Desk · Gran Canaria, Spagna"
+  },
+  "a117-byline": {
+    "en": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T19:17:07+00:00\">11 December 2026</time> · Gran Canaria, Spain",
+    "pt": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T19:17:07+00:00\">11 de dezembro de 2026</time> · Gran Canaria, Espanha",
+    "es": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T19:17:07+00:00\">11 de diciembre de 2026</time> · Gran Canaria, España",
+    "fr": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T19:17:07+00:00\">11 décembre 2026</time> · Gran Canaria, Espagne",
+    "it": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-11T19:17:07+00:00\">11 dicembre 2026</time> · Gran Canaria, Spagna"
+  },
+  "a117-home-title": {
+    "en": "Gran Canaria Bike Week closes with an untimed ride from Maspalomas",
+    "pt": "Gran Canaria Bike Week termina com uma etapa sem cronómetro a partir de Maspalomas",
+    "es": "La Gran Canaria Bike Week cierra con una etapa sin cronómetro desde Maspalomas",
+    "fr": "La Gran Canaria Bike Week s’achève par une étape sans chrono au départ de Maspalomas",
+    "it": "La Gran Canaria Bike Week si chiude con una tappa senza cronometro da Maspalomas"
+  },
+  "card-s109__field__title": {
+    "en": "Gran Canaria Bike Week closes with an untimed ride from Maspalomas",
+    "pt": "Gran Canaria Bike Week termina com uma etapa sem cronómetro a partir de Maspalomas",
+    "es": "La Gran Canaria Bike Week cierra con una etapa sin cronómetro desde Maspalomas",
+    "fr": "La Gran Canaria Bike Week s’achève par une étape sans chrono au départ de Maspalomas",
+    "it": "La Gran Canaria Bike Week si chiude con una tappa senza cronometro da Maspalomas"
+  },
+  "a117-home-tag": {
+    "en": "Cycling",
+    "pt": "Ciclismo",
+    "es": "Ciclismo",
+    "fr": "Cyclisme",
+    "it": "Ciclismo"
+  },
+  "card-s109__field__tag": {
+    "en": "Cycling",
+    "pt": "Ciclismo",
+    "es": "Ciclismo",
+    "fr": "Cyclisme",
+    "it": "Ciclismo"
+  },
+  "a117-home-deck": {
+    "en": "The 38th edition took riders from Pico de las Nieves to the roads of the island’s southeast and the Maspalomas circuit before the 6 December finale.",
+    "pt": "A 38.ª edição levou os ciclistas do Pico de las Nieves às estradas do sudeste da ilha e ao circuito de Maspalomas, antes do encerramento a 6 de dezembro.",
+    "es": "La 38.ª edición llevó a los ciclistas del Pico de las Nieves a las carreteras del sureste de la isla y al circuito de Maspalomas antes del cierre del 6 de diciembre.",
+    "fr": "La 38e édition a emmené les cyclistes du Pico de las Nieves aux routes du sud-est de l’île et au circuit de Maspalomas avant la dernière étape, le 6 décembre.",
+    "it": "La 38ª edizione ha portato i ciclisti dal Pico de las Nieves alle strade del sud-est dell’isola e al circuito di Maspalomas prima del finale del 6 dicembre."
+  },
+  "card-s109__field__deck": {
+    "en": "The 38th edition took riders from Pico de las Nieves to the roads of the island’s southeast and the Maspalomas circuit before the 6 December finale.",
+    "pt": "A 38.ª edição levou os ciclistas do Pico de las Nieves às estradas do sudeste da ilha e ao circuito de Maspalomas, antes do encerramento a 6 de dezembro.",
+    "es": "La 38.ª edición llevó a los ciclistas del Pico de las Nieves a las carreteras del sureste de la isla y al circuito de Maspalomas antes del cierre del 6 de diciembre.",
+    "fr": "La 38e édition a emmené les cyclistes du Pico de las Nieves aux routes du sud-est de l’île et au circuit de Maspalomas avant la dernière étape, le 6 décembre.",
+    "it": "La 38ª edizione ha portato i ciclisti dal Pico de las Nieves alle strade del sud-est dell’isola e al circuito di Maspalomas prima del finale del 6 dicembre."
+  },
+  "card-s109__field__more": {
+    "en": "Read more →",
+    "pt": "Ler mais →",
+    "es": "Leer más →",
+    "fr": "Lire la suite →",
+    "it": "Leggi di più →"
+  }
+});
