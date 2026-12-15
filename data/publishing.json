@@ -11,6 +11,37 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-119.html",
+      "headline": "Pairs take on The Lauceb Games Winter in Argentona",
+      "description": "A barbell indoors, a sandbag outside. Three photographs from the 12 December competition at Lauceb Sport.",
+      "image": "images/lauceb-winter-2026-barbell.jpg",
+      "imageCredit": "Sergio Mendes / Image Media",
+      "imagePhotographers": [
+        "Sergio Mendes"
+      ],
+      "published": "2026-12-15T20:13:12+00:00",
+      "modified": "2026-12-15T20:13:12+00:00",
+      "eventDate": "2026-12-12",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Argentona, Barcelona, Spain",
+      "homepageTag": "Functional Fitness",
+      "homepageTagClass": "tag-functional",
+      "homepageAlt": "An athlete grips the bar wide at Lauceb Sport.",
+      "breakingText": "Pairs take on The Lauceb Games Winter in Argentona",
+      "correspondents": [],
+      "photographers": [
+        "Sergio Mendes",
+        "Michael Rosa",
+        "Paulo Nomade"
+      ],
+      "sourceUrls": [
+        "https://arena.wodbuster.com/competition.aspx?id=4301",
+        "https://arena.wodbuster.com/register.aspx?id=4301",
+        "https://metahibrida.com/calendario/evento/the-lauceb-games-winter-2026/"
+      ]
+    },
+    {
       "file": "article-118.html",
       "headline": "MTV Christmas Party brings A Fábrica dos Sonhos to Europarque",
       "description": "Solo performances and ensemble choreography shared the stage in Santa Maria da Feira on 5 and 6 December.",

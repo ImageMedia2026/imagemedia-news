@@ -495,3 +495,216 @@ Object.assign(window.IM_I18N.content,{
     "it": "Leggi di più →"
   }
 });
+
+Object.assign(window.IM_I18N.content,{
+  "a119-byline": {
+    "en": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:13:12+00:00\">15 December 2026</time> · Argentona, Barcelona, Spain",
+    "pt": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:13:12+00:00\">15 de dezembro de 2026</time> · Argentona, Barcelona, Espanha",
+    "es": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:13:12+00:00\">15 de diciembre de 2026</time> · Argentona, Barcelona, España",
+    "fr": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:13:12+00:00\">15 décembre 2026</time> · Argentona, Barcelona, Espagne",
+    "it": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:13:12+00:00\">15 dicembre 2026</time> · Argentona, Barcelona, Spagna"
+  },
+  "a119-home-byline": {
+    "en": "IM News Editorial Desk · Argentona, Barcelona, Spain",
+    "pt": "IM News Editorial Desk · Argentona, Barcelona, Espanha",
+    "es": "IM News Editorial Desk · Argentona, Barcelona, España",
+    "fr": "IM News Editorial Desk · Argentona, Barcelona, Espagne",
+    "it": "IM News Editorial Desk · Argentona, Barcelona, Spagna"
+  },
+  "a119-tag": {
+    "en": "Functional Fitness",
+    "pt": "Fitness funcional",
+    "es": "Fitness funcional",
+    "fr": "Fitness fonctionnel",
+    "it": "Fitness funzionale"
+  },
+  "a119-title": {
+    "en": "Pairs take on The Lauceb Games Winter in Argentona",
+    "pt": "Argentona recebe a competição de duplas The Lauceb Games Winter",
+    "es": "The Lauceb Games Winter reúne a parejas en Argentona",
+    "fr": "Les duos se mesurent aux épreuves de The Lauceb Games Winter à Argentona",
+    "it": "Gara a coppie ad Argentona per The Lauceb Games Winter"
+  },
+  "a119-deck": {
+    "en": "A barbell indoors, a sandbag outside. Three photographs from the 12 December competition at Lauceb Sport.",
+    "pt": "Uma barra no interior e um saco de areia ao ar livre. Três fotografias da competição de 12 de dezembro no Lauceb Sport.",
+    "es": "Una barra dentro del box y un saco de arena al aire libre. Tres fotografías de la competición del 12 de diciembre en Lauceb Sport.",
+    "fr": "Une barre en salle, un sac de sable en extérieur. Trois images de la compétition du 12 décembre à Lauceb Sport.",
+    "it": "Un bilanciere in palestra, un sacco di sabbia all’aperto. Tre fotografie della gara del 12 dicembre a Lauceb Sport."
+  },
+  "a119-p1": {
+    "en": "A blue mouthguard shows between clenched teeth as a lifter pulls the bar off the floor. Behind him, spectators stand just beyond a strip of yellow and black tape. On Saturday 12 December, Lauceb Sport in Argentona, in the province of Barcelona, hosted the winter edition of The Lauceb Games.",
+    "pt": "O protetor bucal azul vê-se entre os dentes cerrados do atleta quando este levanta a barra do chão. Atrás dele, uma fita amarela e preta separa o público da zona de prova. No sábado, 12 de dezembro, o Lauceb Sport, em Argentona, na província de Barcelona, recebeu a edição de inverno da competição The Lauceb Games.",
+    "es": "El protector bucal azul asoma entre los dientes apretados de un atleta que despega la barra del suelo. A su espalda, una cinta amarilla y negra separa al público de la zona de competición. El sábado 12 de diciembre, Lauceb Sport acogió la edición de invierno de The Lauceb Games en Argentona, en la provincia de Barcelona.",
+    "fr": "Un protège-dents bleu apparaît entre les dents serrées d’un athlète qui décolle la barre du sol. Derrière lui, un ruban jaune et noir sépare le public de l’aire de compétition. Samedi 12 décembre, Lauceb Sport a accueilli l’édition hivernale de The Lauceb Games à Argentona, dans la province de Barcelone.",
+    "it": "Tra i denti stretti dell’atleta spunta un paradenti blu mentre il bilanciere si stacca da terra. Alle sue spalle, un nastro giallo e nero separa il pubblico dalla pedana. Sabato 12 dicembre Lauceb Sport ha ospitato l’edizione invernale di The Lauceb Games ad Argentona, in provincia di Barcellona."
+  },
+  "a119-p2": {
+    "en": "Outdoors, an athlete braces a sandbag against her shoulder with both hands. The load fills half the frame. The competition paired athletes for a single day of tests, with women’s, men’s and mixed pairs in each of three divisions — Scaled, Intermedio and RX.",
+    "pt": "No exterior, uma atleta segura um saco de areia contra o ombro com as duas mãos. A carga ocupa metade da imagem. A competição decorreu num só dia, com duplas femininas, masculinas e mistas em cada uma das três divisões — Scaled, Intermedio e RX.",
+    "es": "Fuera, una atleta sujeta con ambas manos un saco de arena contra el hombro. La carga ocupa medio encuadre. Las pruebas se concentraron en una sola jornada, con parejas femeninas, masculinas y mixtas en cada una de las tres divisiones — Scaled, Intermedio y RX.",
+    "fr": "Dehors, une athlète maintient à deux mains un sac de sable contre son épaule. La charge occupe la moitié du cadre. Les épreuves se sont déroulées sur une seule journée, avec des duos féminins, masculins et mixtes dans chacune des trois divisions — Scaled, Intermedio et RX.",
+    "it": "All’aperto, un’atleta tiene con entrambe le mani un sacco di sabbia contro la spalla. Il carico occupa metà dell’inquadratura. Le prove si sono svolte in una sola giornata, con coppie femminili, maschili e miste in ciascuna delle tre divisioni — Scaled, Intermedio e RX."
+  },
+  "a119-p3": {
+    "en": "In one division, Go hard or go home and Two Girls One Squat both recorded 26 points. WodBuster Arena listed the pair from Animal CrossFit Esparreguera first, ahead of the duo from Travessia Crossfit Club. Las 20 de abril finished third on 30.",
+    "pt": "Numa das classificações do dia, Go hard or go home e Two Girls One Squat somaram 26 pontos cada. A classificação da WodBuster Arena colocou a dupla do Animal CrossFit Esparreguera em primeiro lugar, à frente da dupla do Travessia Crossfit Club. Las 20 de abril ficou em terceiro, com 30 pontos.",
+    "es": "Go hard or go home y Two Girls One Squat empataron a 26 puntos en una de las clasificaciones de la jornada. WodBuster Arena situó a la pareja de Animal CrossFit Esparreguera en primera posición, por delante del dúo de Travessia Crossfit Club. Las 20 de abril ocupó la tercera plaza con 30 puntos.",
+    "fr": "Go hard or go home et Two Girls One Squat ont terminé à égalité avec 26 points dans l’un des classements de la journée. WodBuster Arena a placé le duo d’Animal CrossFit Esparreguera en tête devant celui de Travessia Crossfit Club. Las 20 de abril a pris la troisième place avec 30 points.",
+    "it": "Go hard or go home e Two Girls One Squat hanno chiuso a pari punti, 26 a testa, in una delle classifiche della giornata. WodBuster Arena ha assegnato il primo posto alla coppia di Animal CrossFit Esparreguera davanti al duo di Travessia Crossfit Club. Las 20 de abril si è piazzata terza con 30 punti."
+  },
+  "a119-hero-credit": {
+    "en": "An athlete grips the bar wide at Lauceb Sport. Sergio Mendes / Image Media",
+    "pt": "Um atleta faz uma pega larga na barra no Lauceb Sport. Sergio Mendes / Image Media",
+    "es": "Un atleta agarra la barra con las manos separadas en Lauceb Sport. Sergio Mendes / Image Media",
+    "fr": "Un athlète saisit la barre en prise large à Lauceb Sport. Sergio Mendes / Image Media",
+    "it": "Un atleta impugna il bilanciere con presa larga a Lauceb Sport. Sergio Mendes / Image Media"
+  },
+  "a119-inline1-credit": {
+    "en": "A sandbag carry in the open air in Argentona. Paulo Nomade / Image Media",
+    "pt": "Transporte de um saco de areia ao ar livre em Argentona. Paulo Nomade / Image Media",
+    "es": "Transporte de un saco de arena al aire libre en Argentona. Paulo Nomade / Image Media",
+    "fr": "Porté de sac de sable en plein air à Argentona. Paulo Nomade / Image Media",
+    "it": "Trasporto di un sacco di sabbia all’aperto ad Argentona. Paulo Nomade / Image Media"
+  },
+  "a119-inline2-credit": {
+    "en": "Twelve athletes gather beside an air bike for a group portrait. Michael Rosa / Image Media",
+    "pt": "Doze atletas juntam-se para uma fotografia de grupo junto a uma bicicleta de resistência a ar. Michael Rosa / Image Media",
+    "es": "Doce atletas posan junto a una bicicleta de aire. Michael Rosa / Image Media",
+    "fr": "Douze athlètes posent près d’un vélo à résistance à air. Michael Rosa / Image Media",
+    "it": "Dodici atleti posano accanto a una bici a resistenza ad aria. Michael Rosa / Image Media"
+  },
+  "a119-hero-credit-alt": {
+    "en": "An athlete grips the bar wide at Lauceb Sport.",
+    "pt": "Um atleta faz uma pega larga na barra no Lauceb Sport.",
+    "es": "Un atleta agarra la barra con las manos separadas en Lauceb Sport.",
+    "fr": "Un athlète saisit la barre en prise large à Lauceb Sport.",
+    "it": "Un atleta impugna il bilanciere con presa larga a Lauceb Sport."
+  },
+  "a119-inline1-credit-alt": {
+    "en": "A sandbag carry in the open air in Argentona.",
+    "pt": "Transporte de um saco de areia ao ar livre em Argentona.",
+    "es": "Transporte de un saco de arena al aire libre en Argentona.",
+    "fr": "Porté de sac de sable en plein air à Argentona.",
+    "it": "Trasporto di un sacco di sabbia all’aperto ad Argentona."
+  },
+  "a119-inline2-credit-alt": {
+    "en": "Twelve athletes gather beside an air bike for a group portrait.",
+    "pt": "Doze atletas juntam-se para uma fotografia de grupo junto a uma bicicleta de resistência a ar.",
+    "es": "Doce atletas posan junto a una bicicleta de aire.",
+    "fr": "Douze athlètes posent près d’un vélo à résistance à air.",
+    "it": "Dodici atleti posano accanto a una bici a resistenza ad aria."
+  },
+  "a119-photography": {
+    "en": "Photographic coverage by Sergio Mendes, Michael Rosa and Paulo Nomade / Image Media",
+    "pt": "Cobertura fotográfica de Sergio Mendes, Michael Rosa e Paulo Nomade / Image Media",
+    "es": "Cobertura fotográfica de Sergio Mendes, Michael Rosa y Paulo Nomade / Image Media",
+    "fr": "Couverture photo par Sergio Mendes, Michael Rosa et Paulo Nomade / Image Media",
+    "it": "Copertura fotografica di Sergio Mendes, Michael Rosa e Paulo Nomade / Image Media"
+  },
+  "a119-related-opening": {
+    "en": "Pairs compete at the Torino Team Challenge in Rivoli",
+    "pt": "Duplas em competição no Torino Team Challenge em Rivoli",
+    "es": "Las parejas compiten en el Torino Team Challenge de Rivoli",
+    "fr": "Les duos au Torino Team Challenge à Rivoli",
+    "it": "Le coppie al Torino Team Challenge di Rivoli"
+  },
+  "a119-coverage-title": {
+    "en": "Image Media coverage",
+    "pt": "Cobertura Image Media",
+    "es": "Cobertura Image Media",
+    "fr": "Couverture Image Media",
+    "it": "Copertura Image Media"
+  },
+  "a119-reporting": {
+    "en": "IM News Editorial Desk",
+    "pt": "IM News Editorial Desk",
+    "es": "IM News Editorial Desk",
+    "fr": "IM News Editorial Desk",
+    "it": "IM News Editorial Desk"
+  },
+  "a119-related-title": {
+    "en": "More from Image Media",
+    "pt": "Mais da Image Media",
+    "es": "Más de Image Media",
+    "fr": "À lire sur Image Media",
+    "it": "Altre notizie da Image Media"
+  },
+  "a119-related-link": {
+    "en": "See all Sports coverage →",
+    "pt": "Ver toda a cobertura de Desporto →",
+    "es": "Ver toda la cobertura deportiva →",
+    "fr": "Voir toute l’actualité sportive →",
+    "it": "Leggi tutte le notizie sportive →"
+  },
+  "a119-footer": {
+    "en": "Sports and culture news, without the noise.",
+    "pt": "Notícias de desporto e cultura, sem ruído.",
+    "es": "Noticias de deporte y cultura, sin ruido.",
+    "fr": "L’actualité sportive et culturelle, sans bruit.",
+    "it": "Notizie di sport e cultura, senza rumore."
+  },
+  "a119-tag2": {
+    "en": "Functional Fitness",
+    "pt": "Fitness funcional",
+    "es": "Fitness funcional",
+    "fr": "Fitness fonctionnel",
+    "it": "Fitness funzionale"
+  },
+  "a119-breaking": {
+    "en": "Pairs take on The Lauceb Games Winter in Argentona",
+    "pt": "Argentona recebe a competição de duplas The Lauceb Games Winter",
+    "es": "The Lauceb Games Winter reúne a parejas en Argentona",
+    "fr": "Les duos se mesurent aux épreuves de The Lauceb Games Winter à Argentona",
+    "it": "Gara a coppie ad Argentona per The Lauceb Games Winter"
+  },
+  "card-s110__field__title": {
+    "en": "Pairs take on The Lauceb Games Winter in Argentona",
+    "pt": "Argentona recebe a competição de duplas The Lauceb Games Winter",
+    "es": "The Lauceb Games Winter reúne a parejas en Argentona",
+    "fr": "Les duos se mesurent aux épreuves de The Lauceb Games Winter à Argentona",
+    "it": "Gara a coppie ad Argentona per The Lauceb Games Winter"
+  },
+  "a119-home-title": {
+    "en": "Pairs take on The Lauceb Games Winter in Argentona",
+    "pt": "Argentona recebe a competição de duplas The Lauceb Games Winter",
+    "es": "The Lauceb Games Winter reúne a parejas en Argentona",
+    "fr": "Les duos se mesurent aux épreuves de The Lauceb Games Winter à Argentona",
+    "it": "Gara a coppie ad Argentona per The Lauceb Games Winter"
+  },
+  "card-s110__field__deck": {
+    "en": "A barbell indoors, a sandbag outside. Three photographs from the 12 December competition at Lauceb Sport.",
+    "pt": "Uma barra no interior e um saco de areia ao ar livre. Três fotografias da competição de 12 de dezembro no Lauceb Sport.",
+    "es": "Una barra dentro del box y un saco de arena al aire libre. Tres fotografías de la competición del 12 de diciembre en Lauceb Sport.",
+    "fr": "Une barre en salle, un sac de sable en extérieur. Trois images de la compétition du 12 décembre à Lauceb Sport.",
+    "it": "Un bilanciere in palestra, un sacco di sabbia all’aperto. Tre fotografie della gara del 12 dicembre a Lauceb Sport."
+  },
+  "a119-home-deck": {
+    "en": "A barbell indoors, a sandbag outside. Three photographs from the 12 December competition at Lauceb Sport.",
+    "pt": "Uma barra no interior e um saco de areia ao ar livre. Três fotografias da competição de 12 de dezembro no Lauceb Sport.",
+    "es": "Una barra dentro del box y un saco de arena al aire libre. Tres fotografías de la competición del 12 de diciembre en Lauceb Sport.",
+    "fr": "Une barre en salle, un sac de sable en extérieur. Trois images de la compétition du 12 décembre à Lauceb Sport.",
+    "it": "Un bilanciere in palestra, un sacco di sabbia all’aperto. Tre fotografie della gara del 12 dicembre a Lauceb Sport."
+  },
+  "card-s110__field__tag": {
+    "en": "Functional Fitness",
+    "pt": "Fitness funcional",
+    "es": "Fitness funcional",
+    "fr": "Fitness fonctionnel",
+    "it": "Fitness funzionale"
+  },
+  "a119-home-tag": {
+    "en": "Functional Fitness",
+    "pt": "Fitness funcional",
+    "es": "Fitness funcional",
+    "fr": "Fitness fonctionnel",
+    "it": "Fitness funzionale"
+  },
+  "card-s110__field__more": {
+    "en": "Read more →",
+    "pt": "Ler mais →",
+    "es": "Leer más →",
+    "fr": "Lire la suite →",
+    "it": "Leggi di più →"
+  }
+});
