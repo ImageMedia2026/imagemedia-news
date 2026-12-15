@@ -708,3 +708,216 @@ Object.assign(window.IM_I18N.content,{
     "it": "Leggi di più →"
   }
 });
+
+Object.assign(window.IM_I18N.content,{
+  "a120-byline": {
+    "en": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:33:39+00:00\">15 December 2026</time> · Sabadell, Barcelona, Spain",
+    "pt": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:33:39+00:00\">15 de dezembro de 2026</time> · Sabadell, Barcelona, Espanha",
+    "es": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:33:39+00:00\">15 de diciembre de 2026</time> · Sabadell, Barcelona, España",
+    "fr": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:33:39+00:00\">15 décembre 2026</time> · Sabadell, Barcelona, Espagne",
+    "it": "<a href=\"editorial-standards.html\">IM News Editorial Desk</a> · <time datetime=\"2026-12-15T20:33:39+00:00\">15 dicembre 2026</time> · Sabadell, Barcelona, Spagna"
+  },
+  "a120-home-byline": {
+    "en": "IM News Editorial Desk · Sabadell, Barcelona, Spain",
+    "pt": "IM News Editorial Desk · Sabadell, Barcelona, Espanha",
+    "es": "IM News Editorial Desk · Sabadell, Barcelona, España",
+    "fr": "IM News Editorial Desk · Sabadell, Barcelona, Espagne",
+    "it": "IM News Editorial Desk · Sabadell, Barcelona, Spagna"
+  },
+  "a120-tag": {
+    "en": "Athletics",
+    "pt": "Atletismo",
+    "es": "Atletismo",
+    "fr": "Athlétisme",
+    "it": "Atletica"
+  },
+  "a120-title": {
+    "en": "Montalbán wins the 60m by three hundredths in Sabadell",
+    "pt": "Montalbán vence os 60 m por três centésimos em Sabadell",
+    "es": "Montalbán gana los 60 m por tres centésimas en Sabadell",
+    "fr": "Montalbán remporte le 60 m pour trois centièmes à Sabadell",
+    "it": "Montalbán vince i 60 metri per tre centesimi a Sabadell"
+  },
+  "a120-deck": {
+    "en": "Ariadna Montalbán clocked 7.57 at the Carme Valero indoor track. Paola Serrano and Noa Miguel both finished within four hundredths of the winner.",
+    "pt": "Ariadna Montalbán correu em 7,57 s na pista coberta Carme Valero. Paola Serrano e Noa Miguel ficaram a três e quatro centésimos da vencedora.",
+    "es": "Ariadna Montalbán marcó 7,57 s en la pista cubierta Carme Valero. Paola Serrano y Noa Miguel acabaron a tres y cuatro centésimas de la ganadora.",
+    "fr": "Ariadna Montalbán a couru en 7 s 57 sur la piste couverte Carme Valero. Paola Serrano et Noa Miguel ont terminé à trois et quatre centièmes de la gagnante.",
+    "it": "Ariadna Montalbán ha corso in 7,57 sulla pista indoor Carme Valero. Paola Serrano e Noa Miguel hanno chiuso a tre e quattro centesimi dalla vincitrice."
+  },
+  "a120-p1": {
+    "en": "Ariadna Montalbán ran 7.57 twice on Sunday 13 December at the Pista Coberta de Catalunya Carme Valero in Sabadell. In the first semi-final of the women’s 60m, that put her a hundredth behind Lluna Marsal. In the final, the same time won her the race. Paola Serrano set a personal best of 7.60 for second, just ahead of Noa Miguel in 7.61.",
+    "pt": "Ariadna Montalbán correu os 60 m em 7,57 s por duas vezes no domingo, 13 de dezembro, na Pista Coberta de Catalunya Carme Valero, em Sabadell. Na primeira meia-final feminina, ficou a um centésimo de Lluna Marsal. Na final, a mesma marca valeu-lhe a vitória. Paola Serrano foi segunda com um recorde pessoal de 7,60 s, à frente de Noa Miguel, com 7,61 s.",
+    "es": "Ariadna Montalbán corrió dos veces los 60 m en 7,57 s el domingo 13 de diciembre en la Pista Coberta de Catalunya Carme Valero de Sabadell. En la primera semifinal femenina se quedó a una centésima de Lluna Marsal. En la final, el mismo tiempo le dio la victoria. Paola Serrano fue segunda con marca personal de 7,60 s, por delante de Noa Miguel, que hizo 7,61 s.",
+    "fr": "Dimanche 13 décembre, Ariadna Montalbán a couru deux fois le 60 m en 7 s 57 à la Pista Coberta de Catalunya Carme Valero de Sabadell. En première demi-finale féminine, elle a terminé à un centième de Lluna Marsal. En finale, ce même chrono lui a valu la victoire. Paola Serrano a pris la deuxième place en battant son record personnel en 7 s 60, devant Noa Miguel en 7 s 61.",
+    "it": "Domenica 13 dicembre Ariadna Montalbán ha corso due volte i 60 metri in 7,57 alla Pista Coberta de Catalunya Carme Valero di Sabadell. Nella prima semifinale femminile è arrivata a un centesimo da Lluna Marsal. In finale lo stesso tempo le è valso la vittoria. Paola Serrano è arrivata seconda con il personale di 7,60, davanti a Noa Miguel in 7,61."
+  },
+  "a120-p2": {
+    "en": "The Catalan athletics federation staged the first of its indoor meetings for seniors and under-20s. The men’s 200m alone filled 16 races. In the fifth, Àlex Alloza clocked 23.00 to beat JA Sabadell’s Arnau Farràs by 0.31 seconds.",
+    "pt": "A Federação Catalã de Atletismo organizou a primeira jornada de pista coberta para seniores e sub-20. Só nos 200 m masculinos houve 16 séries. Na quinta, Àlex Alloza venceu em 23,00 s, com 31 centésimos de vantagem sobre Arnau Farràs, da JA Sabadell.",
+    "es": "La Federació Catalana d’Atletisme organizó la primera jornada del control absoluto y sub-20 en pista cubierta. Solo los 200 m masculinos ocuparon 16 series. En la quinta, Àlex Alloza ganó con 23,00 s, 31 centésimas por delante de Arnau Farràs, de la JA Sabadell.",
+    "fr": "La Fédération catalane d’athlétisme organisait sa première journée en salle pour les seniors et les moins de 20 ans. Le seul 200 m masculin a réuni 16 séries. Àlex Alloza a remporté la cinquième en 23 s 00, avec 31 centièmes d’avance sur Arnau Farràs de la JA Sabadell.",
+    "it": "La federazione catalana di atletica ha organizzato la prima giornata indoor per assoluti e under 20. Solo per i 200 metri maschili sono servite 16 serie. Àlex Alloza ha vinto la quinta in 23,00, con 31 centesimi di vantaggio su Arnau Farràs della JA Sabadell."
+  },
+  "a120-p3": {
+    "en": "Less than a second separated the two fastest men over 3,000m. Alejandro Gutiérrez of CE Penedès ran 8:34.85, holding off Pau Portet of CA Granollers, who lowered his personal best to 8:35.79.",
+    "pt": "Menos de um segundo separou os dois primeiros dos 3 000 m masculinos. Alejandro Gutiérrez, do CE Penedès, venceu em 8.34,85, à frente de Pau Portet, do CA Granollers, que baixou o recorde pessoal para 8.35,79.",
+    "es": "Menos de un segundo separó a los dos primeros de los 3.000 m masculinos. Alejandro Gutiérrez, del CE Penedès, ganó en 8:34.85, por delante de Pau Portet, del CA Granollers, que rebajó su marca personal a 8:35.79.",
+    "fr": "Moins d’une seconde a séparé les deux premiers du 3 000 m masculin. Alejandro Gutiérrez du CE Penedès a gagné en 8 min 34 s 85 devant Pau Portet du CA Granollers, qui a porté son record personnel à 8 min 35 s 79.",
+    "it": "Meno di un secondo ha separato i primi due dei 3000 metri maschili. Alejandro Gutiérrez del CE Penedès ha vinto in 8:34.85 davanti a Pau Portet del CA Granollers, che ha migliorato il personale con 8:35.79."
+  },
+  "a120-hero-credit": {
+    "en": "Eight sprinters leave the blocks in Sabadell. Paulo Nomade / Image Media",
+    "pt": "Oito velocistas saem dos blocos em Sabadell. Paulo Nomade / Image Media",
+    "es": "Ocho velocistas salen de los tacos en Sabadell. Paulo Nomade / Image Media",
+    "fr": "Huit sprinteuses quittent les starting-blocks à Sabadell. Paulo Nomade / Image Media",
+    "it": "Otto velociste scattano dai blocchi a Sabadell. Paulo Nomade / Image Media"
+  },
+  "a120-inline1-credit": {
+    "en": "The fifth men’s 200m race seen from track level. Michael Rosa / Image Media",
+    "pt": "A quinta série dos 200 m masculinos ao nível da pista. Michael Rosa / Image Media",
+    "es": "La quinta serie de los 200 m masculinos a ras de pista. Michael Rosa / Image Media",
+    "fr": "La cinquième série du 200 m masculin au ras de la piste. Michael Rosa / Image Media",
+    "it": "La quinta serie dei 200 metri maschili vista a bordo pista. Michael Rosa / Image Media"
+  },
+  "a120-inline2-credit": {
+    "en": "The men’s 3,000m pack follows the inside line around the bend. Paulo Nomade / Image Media",
+    "pt": "O grupo dos 3 000 m masculinos faz a curva por dentro. Paulo Nomade / Image Media",
+    "es": "El grupo de los 3.000 m masculinos toma la curva por el interior. Paulo Nomade / Image Media",
+    "fr": "Le peloton du 3 000 m masculin prend le virage à la corde. Paulo Nomade / Image Media",
+    "it": "Il gruppo dei 3000 metri maschili affronta la curva alla corda. Paulo Nomade / Image Media"
+  },
+  "a120-hero-credit-alt": {
+    "en": "Eight sprinters leave the blocks in Sabadell.",
+    "pt": "Oito velocistas saem dos blocos em Sabadell.",
+    "es": "Ocho velocistas salen de los tacos en Sabadell.",
+    "fr": "Huit sprinteuses quittent les starting-blocks à Sabadell.",
+    "it": "Otto velociste scattano dai blocchi a Sabadell."
+  },
+  "a120-inline1-credit-alt": {
+    "en": "The fifth men’s 200m race seen from track level.",
+    "pt": "A quinta série dos 200 m masculinos ao nível da pista.",
+    "es": "La quinta serie de los 200 m masculinos a ras de pista.",
+    "fr": "La cinquième série du 200 m masculin au ras de la piste.",
+    "it": "La quinta serie dei 200 metri maschili vista a bordo pista."
+  },
+  "a120-inline2-credit-alt": {
+    "en": "The men’s 3,000m pack follows the inside line around the bend.",
+    "pt": "O grupo dos 3 000 m masculinos faz a curva por dentro.",
+    "es": "El grupo de los 3.000 m masculinos toma la curva por el interior.",
+    "fr": "Le peloton du 3 000 m masculin prend le virage à la corde.",
+    "it": "Il gruppo dei 3000 metri maschili affronta la curva alla corda."
+  },
+  "a120-photography": {
+    "en": "Photographic coverage by Paulo Nomade, Sergio Mendes, Michael Rosa and José Ramón Moreno / Image Media",
+    "pt": "Cobertura fotográfica de Paulo Nomade, Sergio Mendes, Michael Rosa e José Ramón Moreno / Image Media",
+    "es": "Cobertura fotográfica de Paulo Nomade, Sergio Mendes, Michael Rosa y José Ramón Moreno / Image Media",
+    "fr": "Couverture photo par Paulo Nomade, Sergio Mendes, Michael Rosa et José Ramón Moreno / Image Media",
+    "it": "Copertura fotografica di Paulo Nomade, Sergio Mendes, Michael Rosa e José Ramón Moreno / Image Media"
+  },
+  "a120-related-opening": {
+    "en": "Gravante and Azeroual win in Piacenza",
+    "pt": "Gravante e Azeroual vencem em Piacenza",
+    "es": "Gravante y Azeroual ganan en Piacenza",
+    "fr": "Gravante et Azeroual s’imposent à Piacenza",
+    "it": "Gravante e Azeroual vincono a Piacenza"
+  },
+  "a120-coverage-title": {
+    "en": "Image Media coverage",
+    "pt": "Cobertura Image Media",
+    "es": "Cobertura Image Media",
+    "fr": "Couverture Image Media",
+    "it": "Copertura Image Media"
+  },
+  "a120-reporting": {
+    "en": "IM News Editorial Desk",
+    "pt": "IM News Editorial Desk",
+    "es": "IM News Editorial Desk",
+    "fr": "IM News Editorial Desk",
+    "it": "IM News Editorial Desk"
+  },
+  "a120-related-title": {
+    "en": "More from Image Media",
+    "pt": "Mais da Image Media",
+    "es": "Más de Image Media",
+    "fr": "À lire sur Image Media",
+    "it": "Altre notizie da Image Media"
+  },
+  "a120-related-link": {
+    "en": "See all Sports coverage →",
+    "pt": "Ver toda a cobertura de Desporto →",
+    "es": "Ver toda la cobertura deportiva →",
+    "fr": "Voir toute l’actualité sportive →",
+    "it": "Leggi tutte le notizie sportive →"
+  },
+  "a120-footer": {
+    "en": "Sports and culture news, without the noise.",
+    "pt": "Notícias de desporto e cultura, sem ruído.",
+    "es": "Noticias de deporte y cultura, sin ruido.",
+    "fr": "L’actualité sportive et culturelle, sans bruit.",
+    "it": "Notizie di sport e cultura, senza rumore."
+  },
+  "a120-tag2": {
+    "en": "Athletics",
+    "pt": "Atletismo",
+    "es": "Atletismo",
+    "fr": "Athlétisme",
+    "it": "Atletica"
+  },
+  "a120-breaking": {
+    "en": "Montalbán wins the 60m by three hundredths in Sabadell",
+    "pt": "Montalbán vence os 60 m por três centésimos em Sabadell",
+    "es": "Montalbán gana los 60 m por tres centésimas en Sabadell",
+    "fr": "Montalbán remporte le 60 m pour trois centièmes à Sabadell",
+    "it": "Montalbán vince i 60 metri per tre centesimi a Sabadell"
+  },
+  "card-s111__field__title": {
+    "en": "Montalbán wins the 60m by three hundredths in Sabadell",
+    "pt": "Montalbán vence os 60 m por três centésimos em Sabadell",
+    "es": "Montalbán gana los 60 m por tres centésimas en Sabadell",
+    "fr": "Montalbán remporte le 60 m pour trois centièmes à Sabadell",
+    "it": "Montalbán vince i 60 metri per tre centesimi a Sabadell"
+  },
+  "a120-home-title": {
+    "en": "Montalbán wins the 60m by three hundredths in Sabadell",
+    "pt": "Montalbán vence os 60 m por três centésimos em Sabadell",
+    "es": "Montalbán gana los 60 m por tres centésimas en Sabadell",
+    "fr": "Montalbán remporte le 60 m pour trois centièmes à Sabadell",
+    "it": "Montalbán vince i 60 metri per tre centesimi a Sabadell"
+  },
+  "card-s111__field__deck": {
+    "en": "Ariadna Montalbán clocked 7.57 at the Carme Valero indoor track. Paola Serrano and Noa Miguel both finished within four hundredths of the winner.",
+    "pt": "Ariadna Montalbán correu em 7,57 s na pista coberta Carme Valero. Paola Serrano e Noa Miguel ficaram a três e quatro centésimos da vencedora.",
+    "es": "Ariadna Montalbán marcó 7,57 s en la pista cubierta Carme Valero. Paola Serrano y Noa Miguel acabaron a tres y cuatro centésimas de la ganadora.",
+    "fr": "Ariadna Montalbán a couru en 7 s 57 sur la piste couverte Carme Valero. Paola Serrano et Noa Miguel ont terminé à trois et quatre centièmes de la gagnante.",
+    "it": "Ariadna Montalbán ha corso in 7,57 sulla pista indoor Carme Valero. Paola Serrano e Noa Miguel hanno chiuso a tre e quattro centesimi dalla vincitrice."
+  },
+  "a120-home-deck": {
+    "en": "Ariadna Montalbán clocked 7.57 at the Carme Valero indoor track. Paola Serrano and Noa Miguel both finished within four hundredths of the winner.",
+    "pt": "Ariadna Montalbán correu em 7,57 s na pista coberta Carme Valero. Paola Serrano e Noa Miguel ficaram a três e quatro centésimos da vencedora.",
+    "es": "Ariadna Montalbán marcó 7,57 s en la pista cubierta Carme Valero. Paola Serrano y Noa Miguel acabaron a tres y cuatro centésimas de la ganadora.",
+    "fr": "Ariadna Montalbán a couru en 7 s 57 sur la piste couverte Carme Valero. Paola Serrano et Noa Miguel ont terminé à trois et quatre centièmes de la gagnante.",
+    "it": "Ariadna Montalbán ha corso in 7,57 sulla pista indoor Carme Valero. Paola Serrano e Noa Miguel hanno chiuso a tre e quattro centesimi dalla vincitrice."
+  },
+  "card-s111__field__tag": {
+    "en": "Athletics",
+    "pt": "Atletismo",
+    "es": "Atletismo",
+    "fr": "Athlétisme",
+    "it": "Atletica"
+  },
+  "a120-home-tag": {
+    "en": "Athletics",
+    "pt": "Atletismo",
+    "es": "Atletismo",
+    "fr": "Athlétisme",
+    "it": "Atletica"
+  },
+  "card-s111__field__more": {
+    "en": "Read more →",
+    "pt": "Ler mais →",
+    "es": "Leer más →",
+    "fr": "Lire la suite →",
+    "it": "Leggi di più →"
+  }
+});

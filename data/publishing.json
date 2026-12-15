@@ -11,6 +11,37 @@
   "managedFromArticle": 64,
   "articles": [
     {
+      "file": "article-120.html",
+      "headline": "Montalbán wins the 60m by three hundredths in Sabadell",
+      "description": "Ariadna Montalbán clocked 7.57 at the Carme Valero indoor track. Paola Serrano and Noa Miguel both finished within four hundredths of the winner.",
+      "image": "images/sabadell-2026-start.jpg",
+      "imageCredit": "Paulo Nomade / Image Media",
+      "imagePhotographers": [
+        "Paulo Nomade"
+      ],
+      "published": "2026-12-15T20:33:39+00:00",
+      "modified": "2026-12-15T20:33:39+00:00",
+      "eventDate": "2026-12-13",
+      "gridMode": "event",
+      "section": "Sports",
+      "location": "Sabadell, Barcelona, Spain",
+      "homepageTag": "Athletics",
+      "homepageTagClass": "tag-athletics",
+      "homepageAlt": "Eight sprinters leave the blocks in Sabadell.",
+      "breakingText": "Montalbán wins the 60m by three hundredths in Sabadell",
+      "correspondents": [],
+      "photographers": [
+        "Paulo Nomade",
+        "Sergio Mendes",
+        "Michael Rosa",
+        "José Ramón Moreno"
+      ],
+      "sourceUrls": [
+        "https://fcatletisme.cat/event/control-absolut-sub20-st-1a-jornada/",
+        "https://fcatletisme.cat/wp-content/uploads/2026/12/resultat-20261213-controlabsolutsub20pcsabadell.pdf"
+      ]
+    },
+    {
       "file": "article-119.html",
       "headline": "Pairs take on The Lauceb Games Winter in Argentona",
       "description": "A barbell indoors, a sandbag outside. Three photographs from the 12 December competition at Lauceb Sport.",
